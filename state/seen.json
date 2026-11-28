@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-11-27T16:57:37+00:00",
+      "checked": "2026-11-28T15:48:36+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-11-27T16:57:46+00:00",
+      "checked": "2026-11-28T15:48:44+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-11-27T16:57:34+00:00",
+      "checked": "2026-11-28T15:48:32+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-11-27T16:57:50+00:00",
+      "checked": "2026-11-28T15:48:48+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-11-27T16:57:22+00:00",
+      "checked": "2026-11-28T15:48:21+00:00",
       "etag": null,
-      "last_modified": "Fri, 27 Nov 2026 16:45:41 GMT"
+      "last_modified": "Sat, 28 Nov 2026 15:48:21 GMT"
     },
     "au-documents": {
-      "checked": "2026-11-27T16:57:27+00:00",
+      "checked": "2026-11-28T15:48:26+00:00",
       "etag": null,
-      "last_modified": "Fri, 27 Nov 2026 16:57:27 GMT"
+      "last_modified": "Sat, 28 Nov 2026 15:47:35 GMT"
     },
     "au-press": {
-      "checked": "2026-11-27T16:57:20+00:00",
+      "checked": "2026-11-28T15:48:18+00:00",
       "etag": null,
-      "last_modified": "Fri, 27 Nov 2026 16:47:02 GMT"
+      "last_modified": "Sat, 28 Nov 2026 15:45:24 GMT"
     },
     "cphia": {
-      "checked": "2026-11-27T16:57:54+00:00",
+      "checked": "2026-11-28T15:48:52+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-11-27T16:57:30+00:00",
+      "checked": "2026-11-28T15:48:29+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-11-27T16:57:58+00:00",
+      "checked": "2026-11-28T15:48:56+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-11-26T17:18:57+00:00",
-      "etag": "W/\"70913eae09acdcb854eea7688ef74e4f\"",
+      "checked": "2026-11-28T15:49:51+00:00",
+      "etag": "W/\"feeb9d528b4d6275ae9934ccf6b5d26b\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-11-27T16:58:58+00:00",
+      "checked": "2026-11-28T15:49:45+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-11-27T16:58:04+00:00",
+      "checked": "2026-11-28T15:49:01+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-11-27T16:58:10+00:00",
-      "etag": "\"1795795938\"",
-      "last_modified": "Fri, 27 Nov 2026 16:12:18 GMT"
+      "checked": "2026-11-28T15:49:07+00:00",
+      "etag": "\"1795860687\"",
+      "last_modified": "Sat, 28 Nov 2026 10:11:27 GMT"
     },
     "who-gb": {
       "checked": "2026-11-27T16:58:07+00:00",
@@ -289,6 +289,10 @@
       "first_seen": "2026-11-25",
       "url": "https://africacdc.org/news-item/statement-of-the-governing-board-of-the-africa-centres-for-disease-control-and-prevention-africa-cdc/"
     },
+    "1bb73b9c56352a62": {
+      "first_seen": "2026-11-28",
+      "url": "https://www.ecowas.int/force-commander-cote-divoire-contingent-receive-ecowas-peacekeeping-medals-in-guinea-bissau/"
+    },
     "1d114b579ffd57e8": {
       "first_seen": "2026-11-18",
       "url": "https://khub.africacdc.org/browse/authors"
@@ -397,6 +401,10 @@
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/pressreleases/20261124/auc-chairperson-statement-attacks-and-port-benghazi-libya"
     },
+    "2fa4b884f74dbb74": {
+      "first_seen": "2026-11-28",
+      "url": "https://au.int/en/pressreleases/20261128/invitation-non-african-states-and-international-institutions-attend-summit"
+    },
     "3036f2f50458ef49": {
       "first_seen": "2026-11-23",
       "url": "https://au.int/en/newsevents/20261123/15th-teacher-policy-dialogue-forum"
@@ -465,6 +473,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261114/africa-day-cop31-water-security-climate-resilience-and-accessible-finance"
     },
+    "3bbd83799f020c7e": {
+      "first_seen": "2026-11-28",
+      "url": "https://au.int/en/speeches/20261127/commemorative-statement-international-day-elimination-child-marriage"
+    },
     "3c290f9d8b6f407a": {
       "first_seen": "2026-11-15",
       "url": "https://africacdc.org/news-item/africa-cdc-et-ethiopian-airlines-offrent-une-reduction-de-20-sur-les-billets-davion-aux-participants-autofinances-de-la-cphia-2026/"
@@ -480,6 +492,10 @@
     "3ce76e025e045c02": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/summit/coordination/6"
+    },
+    "3cf35cd77189ad2e": {
+      "first_seen": "2026-11-28",
+      "url": "https://au.int/en/pressreleases/20261127/au-calls-sustained-youth-inclusion-and-intergenerational-knowledge-transfer"
     },
     "3cf8903b696a5c10": {
       "first_seen": "2026-11-15",
@@ -797,6 +813,10 @@
       "first_seen": "2026-11-15",
       "url": "https://extranet.who.int/nonstateactorsstatements/"
     },
+    "6d42c2f618d472b0": {
+      "first_seen": "2026-11-28",
+      "url": "https://au.int/en/pressreleases/20261125/auc-advances-regulatory-and-institutional-readiness-continental-electricity"
+    },
     "6d60026bb2412fdb": {
       "first_seen": "2026-11-23",
       "url": "https://africacdc.org/news-item/one-in-six-pregnancies-is-to-an-adolescent-girl-yet-only-one-health-facility-in-eight-offers-services-built-for-young-people-new-africa-cdc-report/"
@@ -952,6 +972,10 @@
     "8335675526b7abbe": {
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/index.php/publication/innovative-clinical-training-infectious-disease-management-resource-limited-settings"
+    },
+    "83edde5b765d59f4": {
+      "first_seen": "2026-11-28",
+      "url": "https://www.ecowas.int/the-vice-president-of-the-ecowas-commission-receives-the-spanish-ambassador-to-nigeria/"
     },
     "862fde172b68fa26": {
       "first_seen": "2026-11-16",
@@ -1125,6 +1149,10 @@
       "first_seen": "2026-11-17",
       "url": "https://www.ecowas.int/ecowas-chiefs-of-defence-staff-meet-in-dakar-to-reaffirm-their-commitment-to-collective-security/"
     },
+    "a18a1fdb7d9fc612": {
+      "first_seen": "2026-11-28",
+      "url": "https://www.ecowas.int/ecowas-and-iom-receive-about-180-stranded-ecowas-citizens-returning-from-libya/"
+    },
     "a372824c92638d73": {
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/index.php/en/node/571"
@@ -1168,6 +1196,10 @@
     "aaca1320401e1b97": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/decisions/decisions-forty-fourth-ordinary-session-executive-council"
+    },
+    "ab624815f451a909": {
+      "first_seen": "2026-11-28",
+      "url": "https://www.ecowas.int/the-permanent-representation-of-ecowas-to-au-and-unhcr-reaffirm-their-strategic-partnership-for-the-protection-and-inclusion-of-refugees/"
     },
     "ab932de3f0ec12c9": {
       "first_seen": "2026-11-18",
@@ -1463,6 +1495,10 @@
     },
     "da6f5a7c70f40891": {
       "first_seen": "2026-11-25",
+      "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "da83ccaa668935f2": {
+      "first_seen": "2026-11-28",
       "url": "https://khub.africacdc.org/browse/authors"
     },
     "da8b3f0af2315706": {
