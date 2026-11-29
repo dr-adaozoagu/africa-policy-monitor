@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-11-28T15:48:36+00:00",
+      "checked": "2026-11-29T15:51:40+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-11-28T15:48:44+00:00",
+      "checked": "2026-11-29T15:51:49+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-11-28T15:48:32+00:00",
+      "checked": "2026-11-29T15:51:37+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-11-28T15:48:48+00:00",
+      "checked": "2026-11-29T15:51:53+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-11-28T15:48:21+00:00",
+      "checked": "2026-11-29T15:51:25+00:00",
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 15:48:21 GMT"
+      "last_modified": "Sun, 29 Nov 2026 15:51:24 GMT"
     },
     "au-documents": {
-      "checked": "2026-11-28T15:48:26+00:00",
+      "checked": "2026-11-29T15:51:30+00:00",
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 15:47:35 GMT"
+      "last_modified": "Sun, 29 Nov 2026 15:51:30 GMT"
     },
     "au-press": {
-      "checked": "2026-11-28T15:48:18+00:00",
+      "checked": "2026-11-29T15:51:22+00:00",
       "etag": null,
-      "last_modified": "Sat, 28 Nov 2026 15:45:24 GMT"
+      "last_modified": "Sun, 29 Nov 2026 15:45:22 GMT"
     },
     "cphia": {
-      "checked": "2026-11-28T15:48:52+00:00",
+      "checked": "2026-11-29T15:51:58+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-11-28T15:48:29+00:00",
+      "checked": "2026-11-29T15:51:33+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-11-28T15:48:56+00:00",
+      "checked": "2026-11-29T15:52:02+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-11-28T15:49:51+00:00",
-      "etag": "W/\"feeb9d528b4d6275ae9934ccf6b5d26b\"",
+      "checked": "2026-11-29T15:52:31+00:00",
+      "etag": "W/\"70913eae09acdcb854eea7688ef74e4f\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-11-28T15:49:45+00:00",
+      "checked": "2026-11-29T15:52:26+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-11-28T15:49:01+00:00",
+      "checked": "2026-11-29T15:52:08+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-11-28T15:49:07+00:00",
-      "etag": "\"1795860687\"",
-      "last_modified": "Sat, 28 Nov 2026 10:11:27 GMT"
+      "checked": "2026-11-29T15:52:14+00:00",
+      "etag": "\"1795949937\"",
+      "last_modified": "Sun, 29 Nov 2026 10:58:57 GMT"
     },
     "who-gb": {
       "checked": "2026-11-27T16:58:07+00:00",
@@ -437,6 +437,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/decisions/accra-proclamation-reparations"
     },
+    "36c8572304fb58fd": {
+      "first_seen": "2026-11-29",
+      "url": "https://khub.africacdc.org/browse/authors"
+    },
     "37ab2f811422ca84": {
       "first_seen": "2026-11-16",
       "url": "https://au.int/en/speeches/20261115/statement-he-moses-vilakati-auc-commissioner-arbe-amcen-meeting"
@@ -460,6 +464,10 @@
     "39ff661bd3ef4029": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261110/auc-chairperson-received-he-elzein-ibrahim-hussein-ambassador-sudan"
+    },
+    "3a0235d665a38e07": {
+      "first_seen": "2026-11-29",
+      "url": "https://www.ecowas.int/ecowas-statement-on-the-extension-of-the-transition-timetable-in-the-republic-of-guinea-bissau/"
     },
     "3a7a924634cd12a6": {
       "first_seen": "2026-11-15",
@@ -705,6 +713,10 @@
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/en/press/journey-20-diaspora-seats-representation-participation"
     },
+    "5c9f48adade48cc3": {
+      "first_seen": "2026-11-29",
+      "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2021"
+    },
     "5dbd5ab37d9734a8": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/organs/assembly-union"
@@ -865,6 +877,10 @@
       "first_seen": "2026-11-16",
       "url": "https://www.wahooas.org/web-ooas/publication/improving-infection-prevention-and-control-during-lassa-fever-outbreak-experience"
     },
+    "759019f2edd4d87b": {
+      "first_seen": "2026-11-29",
+      "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2023"
+    },
     "76013bec22fd9e84": {
       "first_seen": "2026-11-17",
       "url": "https://africacdc.org/news-item/cphia-2026-african-leaders-to-convene-in-addis-ababa-to-advance-health-security-and-sovereignty/"
@@ -960,6 +976,10 @@
     "8124b612beafc9d8": {
       "first_seen": "2026-11-17",
       "url": "https://ecosocc.au.int/index.php/en/news/updates/2026-03-12/harvard-africa-health-conference-2026"
+    },
+    "8219d6ecb1c99936": {
+      "first_seen": "2026-11-29",
+      "url": "https://www.ecowas.int/ecowas-commission-launches-second-cohort-of-youth-election-observation-mission-in-the-gambia/"
     },
     "82e60ab1fa14dfa3": {
       "first_seen": "2026-11-23",
@@ -1120,6 +1140,10 @@
     "9aa3c096d496bce9": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/summit/coordination/5"
+    },
+    "9cac3389f1e2498c": {
+      "first_seen": "2026-11-29",
+      "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2024"
     },
     "9d122c9c2cfef4b4": {
       "first_seen": "2026-11-20",
@@ -1357,9 +1381,17 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261113/auc-chairperson-calls-greater-african-ownership-self-reliance-financing"
     },
+    "c6635007cd5597fa": {
+      "first_seen": "2026-11-29",
+      "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2022"
+    },
     "c6b8305d9555452e": {
       "first_seen": "2026-11-15",
       "url": "https://www.threads.com/@africanunion_official"
+    },
+    "c6d0d9688166cd4a": {
+      "first_seen": "2026-11-29",
+      "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2025"
     },
     "c75329ca2170e6c3": {
       "first_seen": "2026-11-15",
@@ -1408,6 +1440,10 @@
     "cc59954302ccb4be": {
       "first_seen": "2026-11-16",
       "url": "https://au.int/en/pressreleases/20261116/au-member-states-implementation-continental-guidelines-return-readmission"
+    },
+    "cc6ad5b84d38b17b": {
+      "first_seen": "2026-11-29",
+      "url": "https://cphia.africacdc.org/participant/login"
     },
     "cd32f7cfdc1efd77": {
       "first_seen": "2026-11-27",
