@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-11-30T19:41:51+00:00",
+      "checked": "2026-12-02T03:29:20+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-11-30T19:41:58+00:00",
+      "checked": "2026-12-02T03:29:28+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-11-30T19:41:47+00:00",
+      "checked": "2026-12-02T03:29:17+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-11-30T19:42:02+00:00",
+      "checked": "2026-12-02T03:29:32+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-11-30T19:41:36+00:00",
+      "checked": "2026-12-02T03:29:05+00:00",
       "etag": null,
-      "last_modified": "Mon, 30 Nov 2026 19:36:49 GMT"
+      "last_modified": "Wed, 02 Dec 2026 03:29:04 GMT"
     },
     "au-documents": {
-      "checked": "2026-11-30T19:41:41+00:00",
+      "checked": "2026-12-02T03:29:10+00:00",
       "etag": null,
-      "last_modified": "Mon, 30 Nov 2026 19:41:40 GMT"
+      "last_modified": "Wed, 02 Dec 2026 03:13:40 GMT"
     },
     "au-press": {
-      "checked": "2026-11-30T19:41:33+00:00",
+      "checked": "2026-12-02T03:29:02+00:00",
       "etag": null,
-      "last_modified": "Mon, 30 Nov 2026 19:31:41 GMT"
+      "last_modified": "Wed, 02 Dec 2026 03:15:21 GMT"
     },
     "cphia": {
-      "checked": "2026-11-30T19:42:06+00:00",
+      "checked": "2026-12-02T03:29:36+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-11-30T19:41:44+00:00",
+      "checked": "2026-12-02T03:29:13+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-11-30T19:42:10+00:00",
+      "checked": "2026-12-02T03:29:40+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-11-30T19:43:08+00:00",
-      "etag": "W/\"feeb9d528b4d6275ae9934ccf6b5d26b\"",
+      "checked": "2026-12-02T03:30:02+00:00",
+      "etag": "W/\"42d5b7a17087af471a3a82157a97af70\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-11-30T19:43:02+00:00",
+      "checked": "2026-12-02T03:29:56+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-11-30T19:42:17+00:00",
+      "checked": "2026-12-02T03:29:45+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-11-30T19:42:23+00:00",
-      "etag": "\"1796053012\"",
-      "last_modified": "Mon, 30 Nov 2026 15:36:52 GMT"
+      "checked": "2026-12-02T03:29:50+00:00",
+      "etag": "\"1796145968\"",
+      "last_modified": "Tue, 01 Dec 2026 17:26:08 GMT"
     },
     "who-gb": {
       "checked": "2026-11-30T19:42:20+00:00",
@@ -148,6 +148,10 @@
     "082637cbaf4bc20d": {
       "first_seen": "2026-11-15",
       "url": "https://www.ecowas.int/ecowas-the-african-union-and-the-iom-highlight-africas-leading-role-in-managing-climate-induced-population-movements-at-cop31/"
+    },
+    "088a62a837bfc265": {
+      "first_seen": "2026-12-02",
+      "url": "https://au.int/en/newsevents/20261201/second-ordinary-session-sixth-legislature-pan-african-parliament"
     },
     "08f5f1f75f618647": {
       "first_seen": "2026-11-15",
@@ -229,9 +233,17 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/documents/20261111/22nd-extraordinary-summit-media-accreditation-form"
     },
+    "1154518113600e65": {
+      "first_seen": "2026-12-02",
+      "url": "https://au.int/en/pressreleases/20261130/african-union-concludes-continental-tvet-enhancement-training-equip-africas"
+    },
     "11a3a983e5cee76f": {
       "first_seen": "2026-11-16",
       "url": "https://www.wahooas.org/web-ooas/publication/governance-model-lassa-fever-and-emerging-infectious-diseases-irrua-institute"
+    },
+    "123912b33ea87759": {
+      "first_seen": "2026-12-02",
+      "url": "https://au.int/en/newsevents/20261201/africa-regional-training-and-consultation-carbon-markets"
     },
     "12402821a2ce2127": {
       "first_seen": "2026-11-21",
@@ -417,6 +429,10 @@
       "first_seen": "2026-11-27",
       "url": "https://www.wahooas.org/web-ooas/news/waho-presents-its-priorities-president-ecowas-commission-abidjan"
     },
+    "33adf81d4a5da713": {
+      "first_seen": "2026-12-02",
+      "url": "https://au.int/en/speeches/20261201/opening-remarks-ambassador-azerbaijan-africa-regional-training-and-consultation"
+    },
     "33fbb35cc7ec66c7": {
       "first_seen": "2026-11-26",
       "url": "https://www.ecowas.int/ecowas-consults-member-state-transport-ministries-and-road-agencies-to-strengthen-road-transport-governance-in-the-region/"
@@ -439,6 +455,10 @@
     },
     "36c8572304fb58fd": {
       "first_seen": "2026-11-29",
+      "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "3702b602305d426b": {
+      "first_seen": "2026-12-02",
       "url": "https://khub.africacdc.org/browse/authors"
     },
     "37ab2f811422ca84": {
@@ -681,6 +701,10 @@
       "first_seen": "2026-11-15",
       "url": "https://smartafrica.org/eaco-and-smart-africa-partner-to-accelerate-africas-digital-transformation-agenda/"
     },
+    "57a5087c400d1224": {
+      "first_seen": "2026-12-02",
+      "url": "https://smartafrica.org/smart-africa-and-digital-impact-alliance-launch-the-ai-leaders-collective-to-turn-africas-ai-priorities-into-action/"
+    },
     "57c829c52aa97a12": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261113/mise-en-oeuvre-de-la-campagne-africaeducatesher-visite-de-terrain-de-lua"
@@ -728,6 +752,10 @@
     "5ff23bfd92801659": {
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/pressreleases/20261124/auc-chairperson-receives-credentials-representative-ecowas"
+    },
+    "6025978a282ebc40": {
+      "first_seen": "2026-12-02",
+      "url": "https://www.ecowas.int/ecowas-celebrates-2026-cohort-of-young-graduates-reaffirms-commitment-to-youth-empowerment-and-regional-integration/"
     },
     "60f8e3d353b07f9e": {
       "first_seen": "2026-11-15",
@@ -997,6 +1025,10 @@
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/index.php/publication/innovative-clinical-training-infectious-disease-management-resource-limited-settings"
     },
+    "83aa583429a194ec": {
+      "first_seen": "2026-12-02",
+      "url": "https://www.ecowas.int/ecowas-commission-inaugurates-the-ecowas-business-council/"
+    },
     "83edde5b765d59f4": {
       "first_seen": "2026-11-28",
       "url": "https://www.ecowas.int/the-vice-president-of-the-ecowas-commission-receives-the-spanish-ambassador-to-nigeria/"
@@ -1044,6 +1076,10 @@
     "8ceed7d55b1d2c0a": {
       "first_seen": "2026-11-15",
       "url": "https://apps.who.int/gb/ebwha/pdf_files/EB160/B160_POW6_en.pdf"
+    },
+    "8d1b0622ad58cd52": {
+      "first_seen": "2026-12-02",
+      "url": "https://www.ecowas.int/remain-committed-and-loyal-to-the-na-force-commander-urges-newly-promoted-nigcoy-5-personnel/"
     },
     "8d4d0d87a3619be1": {
       "first_seen": "2026-11-20",
@@ -1625,6 +1661,10 @@
       "first_seen": "2026-11-26",
       "url": "https://au.int/en/pressreleases/20261125/au-safgrad-organizes-knowledge-exchange-and-experience-sharing-workshop"
     },
+    "e2c1a53dbc669e54": {
+      "first_seen": "2026-12-02",
+      "url": "https://www.ecowas.int/ecowas-commission-launches-speech-to-text-platform-to-modernise-conference-management-and-multilingual-services/"
+    },
     "e41111041d04dd96": {
       "first_seen": "2026-11-16",
       "url": "https://www.wahooas.org/web-ooas/publication/waho-performance-report-jan-oct-2026"
@@ -1705,6 +1745,10 @@
       "first_seen": "2026-11-15",
       "url": "https://smartafrica.org/kitsoft-and-smart-africa-to-cooperate-on-digital-transformation-of-governments/"
     },
+    "ef84f33c363d8add": {
+      "first_seen": "2026-12-02",
+      "url": "https://www.ecowas.int/ecowas-supports-construction-of-mental-health-and-wellness-centre-for-liberias-armed-forces/"
+    },
     "f0df2f6b4a4e11b8": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/attendance-to-duty-using-biometrics-and-location-based-services-in-the-health-sector"
@@ -1768,6 +1812,10 @@
     "f86f1ed9eafeff90": {
       "first_seen": "2026-11-15",
       "url": "https://wahooas.org/diaspora-en"
+    },
+    "fb451a1f7aa2b051": {
+      "first_seen": "2026-12-02",
+      "url": "https://au.int/en/speeches/20261201/opening-statement-he-moses-vilakati-commissioner-agriculture-rural-development"
     },
     "fbc85106ea146d40": {
       "first_seen": "2026-11-15",
