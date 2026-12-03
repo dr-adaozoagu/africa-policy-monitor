@@ -1,39 +1,39 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-02T03:29:20+00:00",
+      "checked": "2026-12-03T08:11:10+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-02T03:29:28+00:00",
+      "checked": "2026-12-03T08:11:18+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-02T03:29:17+00:00",
+      "checked": "2026-12-03T08:11:06+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-02T03:29:32+00:00",
+      "checked": "2026-12-03T08:11:22+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-02T03:29:05+00:00",
+      "checked": "2026-12-03T08:10:55+00:00",
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 03:29:04 GMT"
+      "last_modified": "Thu, 03 Dec 2026 08:10:55 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-02T03:29:10+00:00",
+      "checked": "2026-12-03T08:11:00+00:00",
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 03:13:40 GMT"
+      "last_modified": "Thu, 03 Dec 2026 08:02:37 GMT"
     },
     "au-press": {
-      "checked": "2026-12-02T03:29:02+00:00",
+      "checked": "2026-12-03T08:10:52+00:00",
       "etag": null,
-      "last_modified": "Wed, 02 Dec 2026 03:15:21 GMT"
+      "last_modified": "Thu, 03 Dec 2026 08:00:54 GMT"
     },
     "cphia": {
       "checked": "2026-12-02T03:29:36+00:00",
@@ -41,12 +41,12 @@
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-02T03:29:13+00:00",
+      "checked": "2026-12-03T08:11:03+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-12-02T03:29:40+00:00",
+      "checked": "2026-12-03T08:13:04+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -56,19 +56,19 @@
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-02T03:29:56+00:00",
+      "checked": "2026-12-03T08:13:22+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-02T03:29:45+00:00",
+      "checked": "2026-12-03T08:13:10+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-02T03:29:50+00:00",
-      "etag": "\"1796145968\"",
-      "last_modified": "Tue, 01 Dec 2026 17:26:08 GMT"
+      "checked": "2026-12-03T08:13:16+00:00",
+      "etag": "\"1796232884\"",
+      "last_modified": "Wed, 02 Dec 2026 17:34:44 GMT"
     },
     "who-gb": {
       "checked": "2026-11-30T19:42:20+00:00",
@@ -309,6 +309,10 @@
       "first_seen": "2026-11-18",
       "url": "https://khub.africacdc.org/browse/authors"
     },
+    "1dbd3821d98518f4": {
+      "first_seen": "2026-12-03",
+      "url": "https://www.ecowas.int/ecowas-strengthens-cooperation-between-the-national-early-warning-and-response-mechanisms-of-ghana-and-cote-divoire/"
+    },
     "1ea6af558a16b191": {
       "first_seen": "2026-11-18",
       "url": "https://au.int/en/pressreleases/20261118/ambassador-grenada-presents-credentials"
@@ -356,6 +360,10 @@
     "251ab2438ec8d72b": {
       "first_seen": "2026-11-15",
       "url": "https://africacdc.org/news-item/africa-cdc-develops-action-plan-to-address-ncds-injuries-and-mental-health/"
+    },
+    "263edadfb46e1ebf": {
+      "first_seen": "2026-12-03",
+      "url": "https://www.ecowas.int/ecowas-launches-regional-initiative-to-strengthen-womens-leadership-in-cybersecurity/"
     },
     "273a45b195e9d1df": {
       "first_seen": "2026-11-15",
@@ -409,6 +417,10 @@
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/video-library/waho-convenes-technical-session-regional-community-health-policy-cotonou-23-march"
     },
+    "2d37beafc249cf8d": {
+      "first_seen": "2026-12-03",
+      "url": "https://www.ecowas.int/un-deputy-secretary-general-pays-courtesy-visit-to-ecowas-commission-president-reaffirms-commitment-to-stronger-un-ecowas-cooperation/"
+    },
     "2db9b0246cde6b83": {
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/pressreleases/20261124/auc-chairperson-statement-attacks-and-port-benghazi-libya"
@@ -424,6 +436,10 @@
     "31cf23d4647d90e3": {
       "first_seen": "2026-11-18",
       "url": "https://www.wahooas.org/web-ooas/index.php/news/waho-moves-improve-access-quality-healthcare-through-better-health-workforce-training-west"
+    },
+    "3356c215bedb00fc": {
+      "first_seen": "2026-12-03",
+      "url": "https://africacdc.org/news-item/africa-cdc-launches-health-law-and-preparedness-consortium-to-strengthen-preparedness-and-response/"
     },
     "336d3f45ad40d1ca": {
       "first_seen": "2026-11-27",
@@ -460,6 +476,10 @@
     "3702b602305d426b": {
       "first_seen": "2026-12-02",
       "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "3764900a8ba68e46": {
+      "first_seen": "2026-12-03",
+      "url": "https://au.int/en/pressreleases/20261202/strengthening-au-uk-cooperation-ai-and-emerging-security-threats"
     },
     "37ab2f811422ca84": {
       "first_seen": "2026-11-16",
@@ -592,6 +612,10 @@
     "47f625b22c2dba6c": {
       "first_seen": "2026-11-24",
       "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "4807f1e311195e35": {
+      "first_seen": "2026-12-03",
+      "url": "https://au.int/en/pressreleases/20261201/first-african-day-african-martyrs-victims-transatlantic-slave-trade"
     },
     "48bbd880a4a3ee2c": {
       "first_seen": "2026-11-15",
@@ -728,6 +752,10 @@
     "5b3894c703ca6cf5": {
       "first_seen": "2026-11-27",
       "url": "https://www.wahooas.org/web-ooas/index.php/publication/waho-annual-report-2021"
+    },
+    "5bcad82cb171f3cf": {
+      "first_seen": "2026-12-03",
+      "url": "https://au.int/en/pressreleases/20261127/afrec-validates-modernised-continental-energy-data-system-nairobi"
     },
     "5bcca61f0e7ccc8c": {
       "first_seen": "2026-11-15",
@@ -1065,6 +1093,10 @@
       "first_seen": "2026-11-23",
       "url": "https://au.int/en/newsevents/20261123/continental-tvet-pedagogical-and-leadership-skills-enhancement-training"
     },
+    "8be0f7446f44f3c4": {
+      "first_seen": "2026-12-03",
+      "url": "https://au.int/en/speeches/20261127/commemorative-statement-international-day-elimination-child-marriage"
+    },
     "8c05d0a82a74be5f": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/speeches/20261113/minister-foreign-affairs-ghana-27th-executive-council-session"
@@ -1108,6 +1140,10 @@
     "8ff2264d1f6b88c7": {
       "first_seen": "2026-11-15",
       "url": "https://www.facebook.com/AfricanUnionCommission"
+    },
+    "900318f70ac4bc76": {
+      "first_seen": "2026-12-03",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "908c9a5425f3d18b": {
       "first_seen": "2026-11-20",
@@ -1189,6 +1225,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/summit/coordination/5"
     },
+    "9c8d1253171bf8fd": {
+      "first_seen": "2026-12-03",
+      "url": "https://au.int/en/newsevents/20261202/22nd-extraordinary-summit-african-manufacturing-health-products"
+    },
     "9cac3389f1e2498c": {
       "first_seen": "2026-11-29",
       "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2024"
@@ -1232,6 +1272,10 @@
     "a3851f61f4ebc64f": {
       "first_seen": "2026-11-17",
       "url": "https://ecosocc.au.int/en/news/articles/2026-08-11/ecosocc-include-perception-study-featured-ecosocc-citizens-forum-2026"
+    },
+    "a394a78907ee8699": {
+      "first_seen": "2026-12-03",
+      "url": "https://au.int/en/summit/coordination/4"
     },
     "a4d188c9c94e5d72": {
       "first_seen": "2026-11-15",
@@ -1672,6 +1716,10 @@
     "e577c79b839f773f": {
       "first_seen": "2026-11-15",
       "url": "https://data.wahooas.org/outbreaks/"
+    },
+    "e5b4af5dbb337c25": {
+      "first_seen": "2026-12-03",
+      "url": "https://au.int/en/document/aids-watch-africa-strategic-framework-2016-2030"
     },
     "e6fd4b72be79a049": {
       "first_seen": "2026-11-15",
