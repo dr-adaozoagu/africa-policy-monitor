@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-04T15:19:45+00:00",
+      "checked": "2026-12-05T15:55:44+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-04T15:19:53+00:00",
+      "checked": "2026-12-05T15:55:52+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-04T15:19:42+00:00",
+      "checked": "2026-12-05T15:55:41+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-04T15:19:57+00:00",
+      "checked": "2026-12-05T15:55:56+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-04T15:19:30+00:00",
+      "checked": "2026-12-05T15:55:29+00:00",
       "etag": null,
-      "last_modified": "Fri, 04 Dec 2026 15:08:43 GMT"
+      "last_modified": "Sat, 05 Dec 2026 15:55:28 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-04T15:19:35+00:00",
+      "checked": "2026-12-05T15:55:34+00:00",
       "etag": null,
-      "last_modified": "Fri, 04 Dec 2026 15:19:35 GMT"
+      "last_modified": "Sat, 05 Dec 2026 15:55:34 GMT"
     },
     "au-press": {
-      "checked": "2026-12-04T15:19:28+00:00",
+      "checked": "2026-12-05T15:55:26+00:00",
       "etag": null,
-      "last_modified": "Fri, 04 Dec 2026 15:16:19 GMT"
+      "last_modified": "Sat, 05 Dec 2026 15:45:20 GMT"
     },
     "cphia": {
-      "checked": "2026-12-04T15:20:01+00:00",
+      "checked": "2026-12-05T15:56:00+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-04T15:19:38+00:00",
+      "checked": "2026-12-05T15:55:37+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-12-04T15:20:05+00:00",
+      "checked": "2026-12-05T15:56:04+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-02T03:30:02+00:00",
-      "etag": "W/\"42d5b7a17087af471a3a82157a97af70\"",
+      "checked": "2026-12-05T15:56:27+00:00",
+      "etag": "W/\"f85829e88ad2a78c25bdc5300e52b6a0\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-04T15:20:54+00:00",
+      "checked": "2026-12-05T15:56:21+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-04T15:20:10+00:00",
+      "checked": "2026-12-05T15:56:09+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-04T15:20:16+00:00",
-      "etag": "\"1796387812\"",
-      "last_modified": "Fri, 04 Dec 2026 12:36:52 GMT"
+      "checked": "2026-12-05T15:56:15+00:00",
+      "etag": "\"1796477788\"",
+      "last_modified": "Sat, 05 Dec 2026 13:36:28 GMT"
     },
     "who-gb": {
       "checked": "2026-11-30T19:42:20+00:00",
@@ -168,6 +168,10 @@
     "0997d43e895d4c0a": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/tag/bundibugyo-virus-disease-may-2026"
+    },
+    "0b603d74715580d4": {
+      "first_seen": "2026-12-05",
+      "url": "https://au.int/en/speeches/20261201/opening-statement-he-moses-vilakati-commissioner-agriculture-rural-development"
     },
     "0b8808d810fccf37": {
       "first_seen": "2026-11-19",
@@ -272,6 +276,10 @@
     "144b2c94b1655ad4": {
       "first_seen": "2026-11-15",
       "url": "https://apps.who.int/gb/ebwha/pdf_files/EB160/B160_POW1_en.pdf"
+    },
+    "149146a1a0e72de5": {
+      "first_seen": "2026-12-05",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "1667af1d400cd0b4": {
       "first_seen": "2026-11-27",
@@ -417,6 +425,10 @@
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/speeches/20261124/discours-douverture-de-monsieur-cheikh-tidiane-dieye-ministre-de-lhydraulique-et"
     },
+    "2ae6a6c6aaf9f35a": {
+      "first_seen": "2026-12-05",
+      "url": "https://au.int/en/pressreleases/20261205/auc-chairperson-welcomes-progress-ethiopias-national-dialogue-process"
+    },
     "2b08c177c379f210": {
       "first_seen": "2026-11-15",
       "url": "http://apps.who.int/gb/statements/EB160/"
@@ -424,6 +436,10 @@
     "2b614b4652148a69": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/decisions"
+    },
+    "2b7cca65a6c73412": {
+      "first_seen": "2026-12-05",
+      "url": "https://au.int/en/pressreleases/20261204/first-strategic-engagement-african-group-ambassadors-accredited-egypt"
     },
     "2d1175d7fb91ad88": {
       "first_seen": "2026-11-15",
@@ -1185,6 +1201,10 @@
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/news/waho-moves-improve-access-specialised-healthcare-through-harmonised-training-west-africa"
     },
+    "92da82f02f50c9e0": {
+      "first_seen": "2026-12-05",
+      "url": "https://www.ecowas.int/ecowas-strengthens-cooperation-between-the-national-early-warning-and-response-mechanisms-of-ghana-and-cote-divoire-2/"
+    },
     "92f9b82a1218ab1b": {
       "first_seen": "2026-11-17",
       "url": "https://ecosocc.au.int/index.php/en/documents/2026-02-11/2026-ecosocc-annual-procurement-plan"
@@ -1372,6 +1392,10 @@
     "ae26ed11d5aacb3d": {
       "first_seen": "2026-11-21",
       "url": "https://au.int/en/speeches/20261117/statement-harsen-nyambe-nyambe-director-sustainable-environment-and-blue-economy"
+    },
+    "af01dcb22927714e": {
+      "first_seen": "2026-12-05",
+      "url": "https://au.int/en/speeches/20261201/opening-remarks-ambassador-azerbaijan-africa-regional-training-and-consultation"
     },
     "afb41a57d8500bc1": {
       "first_seen": "2026-11-21",
@@ -1592,6 +1616,10 @@
     "ce5b61469c2e953d": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261111/auc-chairperson-received-un-secretary-generals-personal-envoy-sudan"
+    },
+    "cf3de539d0b77ccf": {
+      "first_seen": "2026-12-05",
+      "url": "https://www.ecowas.int/ecowas-commission-organises-an-exhibition-on-the-sidelines-of-the-40th-meeting-of-the-administration-and-finance-committee-afc/"
     },
     "cf4de3bf84d1dbf3": {
       "first_seen": "2026-11-15",

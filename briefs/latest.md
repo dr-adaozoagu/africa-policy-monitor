@@ -1,11 +1,9 @@
-# Index discovery scan — 2026-12-04T15:21:04+00:00
+# Index discovery scan — 2026-12-05T15:56:29+00:00
 
 Candidates require primary-page verification. Newly discovered does not mean newly published. Retitled does not mean substantively revised.
 
 ## Candidates
-
-- WHO AFRO — Giving communities a voice in Ghana’s digital health future (newly discovered candidate)
-  https://www.afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future
+No new or retitled matching links detected on successfully checked, previously baselined indexes. This does not establish absence of policy developments.
 
 ## Coverage
 12/13 sources fetched; 0 new baselines.
