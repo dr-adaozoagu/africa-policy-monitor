@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-06T15:56:30+00:00",
+      "checked": "2026-12-07T20:10:09+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-06T15:56:38+00:00",
+      "checked": "2026-12-07T20:10:17+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-06T15:56:26+00:00",
+      "checked": "2026-12-07T20:10:06+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-06T15:56:42+00:00",
+      "checked": "2026-12-07T20:10:21+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-06T15:56:14+00:00",
+      "checked": "2026-12-07T20:09:55+00:00",
       "etag": null,
-      "last_modified": "Sun, 06 Dec 2026 15:37:57 GMT"
+      "last_modified": "Mon, 07 Dec 2026 20:09:44 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-06T15:56:19+00:00",
+      "checked": "2026-12-07T20:10:00+00:00",
       "etag": null,
-      "last_modified": "Sun, 06 Dec 2026 15:52:19 GMT"
+      "last_modified": "Mon, 07 Dec 2026 20:04:54 GMT"
     },
     "au-press": {
-      "checked": "2026-12-06T15:56:12+00:00",
+      "checked": "2026-12-07T20:09:53+00:00",
       "etag": null,
-      "last_modified": "Sun, 06 Dec 2026 15:45:31 GMT"
+      "last_modified": "Mon, 07 Dec 2026 20:00:44 GMT"
     },
     "cphia": {
-      "checked": "2026-12-06T15:56:47+00:00",
+      "checked": "2026-12-07T20:10:25+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-06T15:56:22+00:00",
+      "checked": "2026-12-07T20:10:02+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-12-06T15:56:51+00:00",
+      "checked": "2026-12-07T20:10:28+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-05T15:56:27+00:00",
-      "etag": "W/\"f85829e88ad2a78c25bdc5300e52b6a0\"",
+      "checked": "2026-12-07T20:10:52+00:00",
+      "etag": "W/\"42d5b7a17087af471a3a82157a97af70\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-06T15:57:10+00:00",
+      "checked": "2026-12-07T20:10:46+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-06T15:56:56+00:00",
+      "checked": "2026-12-07T20:10:33+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-06T15:57:02+00:00",
-      "etag": "\"1796533251\"",
-      "last_modified": "Sun, 06 Dec 2026 05:00:51 GMT"
+      "checked": "2026-12-07T20:10:39+00:00",
+      "etag": "\"1796673357\"",
+      "last_modified": "Mon, 07 Dec 2026 19:55:57 GMT"
     },
     "who-gb": {
       "checked": "2026-11-30T19:42:20+00:00",
@@ -329,6 +329,10 @@
       "first_seen": "2026-12-03",
       "url": "https://www.ecowas.int/ecowas-strengthens-cooperation-between-the-national-early-warning-and-response-mechanisms-of-ghana-and-cote-divoire/"
     },
+    "1e706c3db40d19d5": {
+      "first_seen": "2026-12-07",
+      "url": "https://www.ecowas.int/ecowas-commission-president-general-birame-diop-received-in-audience-by-guineas-president-mamadi-doumbouya-as-part-of-his-regional-tour-of-ecowas-member-states/"
+    },
     "1ea6af558a16b191": {
       "first_seen": "2026-11-18",
       "url": "https://au.int/en/pressreleases/20261118/ambassador-grenada-presents-credentials"
@@ -365,6 +369,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/decisions/decisions-forty-sixth-ordinary-session-executive-council"
     },
+    "223ccc3b933acd03": {
+      "first_seen": "2026-12-07",
+      "url": "https://www.ecowas.int/the-permanent-representation-of-ecowas-to-the-african-union-advocates-for-institutional-complementarity-and-the-defense-of-regional-interests/"
+    },
     "228e5435927baa17": {
       "first_seen": "2026-11-15",
       "url": "https://www.ecowas.int/dakar-2026-yog-ecowas-closes-its-village-and-celebrates-the-success-of-the-first-youth-olympic-games-held-in-africa/"
@@ -380,6 +388,10 @@
     "251ab2438ec8d72b": {
       "first_seen": "2026-11-15",
       "url": "https://africacdc.org/news-item/africa-cdc-develops-action-plan-to-address-ncds-injuries-and-mental-health/"
+    },
+    "2553f356d6a54ab4": {
+      "first_seen": "2026-12-07",
+      "url": "https://www.ecowas.int/ecowas-commission-president-urges-administration-and-finance-committee-afc-to-align-the-2027-budget-with-the-agenda-3-6-9/"
     },
     "263edadfb46e1ebf": {
       "first_seen": "2026-12-03",
@@ -457,6 +469,10 @@
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/pressreleases/20261124/auc-chairperson-statement-attacks-and-port-benghazi-libya"
     },
+    "2e882f44b9cf2eeb": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/pressreleases/20261207/auc-chairperson-receives-letters-credence-irelands-ambassador"
+    },
     "2ef12695ac3fb8eb": {
       "first_seen": "2026-12-04",
       "url": "https://au.int/en/speeches/20261203/opening-statement-he-amma-twum-amoah-commissioner-health-humanitarian-affairs-and"
@@ -472,6 +488,10 @@
     "31cf23d4647d90e3": {
       "first_seen": "2026-11-18",
       "url": "https://www.wahooas.org/web-ooas/index.php/news/waho-moves-improve-access-quality-healthcare-through-better-health-workforce-training-west"
+    },
+    "3290ac8ea0d41638": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/pressreleases/20261207/auc-chairperson-mourns-lives-lost-mauritania-calls-stronger-protection"
     },
     "3356c215bedb00fc": {
       "first_seen": "2026-12-03",
@@ -504,6 +524,10 @@
     "3640c9755bbc05b7": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/decisions/accra-proclamation-reparations"
+    },
+    "365e3e28a83a4937": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/pressreleases/20261207/uk-and-auc-high-level-dialogue-2026-joint-statement"
     },
     "36c8572304fb58fd": {
       "first_seen": "2026-11-29",
@@ -585,6 +609,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/speeches/20261112/speech-he-commissioner-vilakati-african-union-commission-behalf-he-mahamoud-ali"
     },
+    "3d4f885d6c6b81b5": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/speeches/20261203/opening-statement-he-amma-twum-amoah-commissioner-health-humanitarian-affairs-and"
+    },
     "3e4c2209a8c18065": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/newsevents/20261113/27th-extraordinary-session-executive-council-african-union"
@@ -624,6 +652,10 @@
     "4427f32198c096de": {
       "first_seen": "2026-11-17",
       "url": "https://cphia.africacdc.org/programme?session=378"
+    },
+    "44a2e9a763841771": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/pressreleases/20261207/awim-10-african-union-calls-greater-womens-leadership-ownership-and-economic"
     },
     "4586e5cb340094a6": {
       "first_seen": "2026-11-15",
@@ -704,6 +736,10 @@
     "4e2139d90a4580e5": {
       "first_seen": "2026-11-26",
       "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "4fa3e25a2fbd3cc6": {
+      "first_seen": "2026-12-07",
+      "url": "https://www.wahooas.org/web-ooas/publication/forecasting-demand-lassa-fever-vaccines"
     },
     "507ba56ff9b2f458": {
       "first_seen": "2026-11-27",
@@ -825,6 +861,10 @@
       "first_seen": "2026-11-15",
       "url": "https://www.who.int/about/governance/world-health-assembly"
     },
+    "5e67cc79900fa696": {
+      "first_seen": "2026-12-07",
+      "url": "https://www.ecowas.int/the-gambia-presidential-election-ecowas-head-of-mission-visits-polling-units-commends-voter-turnout-and-peaceful-conduct/"
+    },
     "5ff23bfd92801659": {
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/pressreleases/20261124/auc-chairperson-receives-credentials-representative-ecowas"
@@ -868,6 +908,10 @@
     "63436c9197f3ccd3": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261110/auc-chairperson-received-president-pan-african-parliament-pap"
+    },
+    "635f8fcf581b0761": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/speeches/20261203/keynote-address-leslie-richer-director-information-communication-ten-years"
     },
     "63e05035fe3937df": {
       "first_seen": "2026-11-15",
@@ -1233,6 +1277,10 @@
       "first_seen": "2026-11-15",
       "url": "https://apps.who.int/gb/ebwha/pdf_files/EB160/B160_POW3_en.pdf"
     },
+    "975d674884f136f1": {
+      "first_seen": "2026-12-07",
+      "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/"
+    },
     "979edc621b6b474f": {
       "first_seen": "2026-11-26",
       "url": "https://www.ecowas.int/ecowas-renews-call-for-collective-action-stronger-regional-cooperation-to-address-west-africas-growing-peace-and-security-challenges/"
@@ -1404,6 +1452,10 @@
     "afb41a57d8500bc1": {
       "first_seen": "2026-11-21",
       "url": "https://africacdc.org/news-item/from-leadership-to-action-advancing-nigerias-local-vaccine-research-and-manufacturing-capacity/"
+    },
+    "afb93f59e87e3b34": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/pressreleases/20261207/advancing-african-union-czech-republic-relations"
     },
     "b086a98457adc40b": {
       "first_seen": "2026-11-15",
@@ -1613,6 +1665,10 @@
       "first_seen": "2026-11-26",
       "url": "https://au.int/en/speeches/20261124/opening-statement-harsen-nyambe-nyambe"
     },
+    "cdfc58702b0926f6": {
+      "first_seen": "2026-12-07",
+      "url": "https://khub.africacdc.org/browse/authors"
+    },
     "ce4bc2e532e77758": {
       "first_seen": "2026-11-18",
       "url": "https://www.wahooas.org/web-ooas/index.php/news/waho-advances-harmonised-specialised-training-medical-laboratory-sciences-veterinary-medicine"
@@ -1672,6 +1728,10 @@
     "d71f25bb00c852b0": {
       "first_seen": "2026-11-15",
       "url": "https://africacdc.org/news-item/declaration-dafrica-cdc-sur-lattaque-au-nord-kivu-en-rdc/"
+    },
+    "d7a2313175592315": {
+      "first_seen": "2026-12-07",
+      "url": "https://www.ecowas.int/ecowas-vice-president-hosts-delegates-of-the-40th-administration-and-finance-committee-at-the-early-warning-situation-room/"
     },
     "d8655d4d5157facd": {
       "first_seen": "2026-11-25",
@@ -1948,6 +2008,10 @@
     "fb451a1f7aa2b051": {
       "first_seen": "2026-12-02",
       "url": "https://au.int/en/speeches/20261201/opening-statement-he-moses-vilakati-commissioner-agriculture-rural-development"
+    },
+    "fb8e0a093b26be3e": {
+      "first_seen": "2026-12-07",
+      "url": "https://au.int/en/pressreleases/20261207/auc-chairperson-receives-letters-credentials-new-permanent-rep-chad"
     },
     "fbc85106ea146d40": {
       "first_seen": "2026-11-15",
