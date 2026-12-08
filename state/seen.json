@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-07T20:10:09+00:00",
+      "checked": "2026-12-08T19:00:53+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-07T20:10:17+00:00",
+      "checked": "2026-12-08T19:01:01+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-07T20:10:06+00:00",
+      "checked": "2026-12-08T19:00:50+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-07T20:10:21+00:00",
+      "checked": "2026-12-08T19:01:05+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-07T20:09:55+00:00",
+      "checked": "2026-12-08T19:00:38+00:00",
       "etag": null,
-      "last_modified": "Mon, 07 Dec 2026 20:09:44 GMT"
+      "last_modified": "Tue, 08 Dec 2026 19:00:37 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-07T20:10:00+00:00",
+      "checked": "2026-12-08T19:00:43+00:00",
       "etag": null,
-      "last_modified": "Mon, 07 Dec 2026 20:04:54 GMT"
+      "last_modified": "Tue, 08 Dec 2026 18:46:35 GMT"
     },
     "au-press": {
-      "checked": "2026-12-07T20:09:53+00:00",
+      "checked": "2026-12-08T19:00:35+00:00",
       "etag": null,
-      "last_modified": "Mon, 07 Dec 2026 20:00:44 GMT"
+      "last_modified": "Tue, 08 Dec 2026 19:00:20 GMT"
     },
     "cphia": {
-      "checked": "2026-12-07T20:10:25+00:00",
+      "checked": "2026-12-08T19:01:09+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-07T20:10:02+00:00",
+      "checked": "2026-12-08T19:00:46+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-12-07T20:10:28+00:00",
+      "checked": "2026-12-08T19:01:15+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -56,19 +56,19 @@
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-07T20:10:46+00:00",
+      "checked": "2026-12-08T19:01:36+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-07T20:10:33+00:00",
+      "checked": "2026-12-08T19:01:20+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-07T20:10:39+00:00",
-      "etag": "\"1796673357\"",
-      "last_modified": "Mon, 07 Dec 2026 19:55:57 GMT"
+      "checked": "2026-12-08T19:01:26+00:00",
+      "etag": "\"1796734397-gzip\"",
+      "last_modified": "Tue, 08 Dec 2026 12:53:17 GMT"
     },
     "who-gb": {
       "checked": "2026-11-30T19:42:20+00:00",
@@ -316,6 +316,10 @@
     "19d954daa5938eed": {
       "first_seen": "2026-11-25",
       "url": "https://africacdc.org/news-item/statement-of-the-governing-board-of-the-africa-centres-for-disease-control-and-prevention-africa-cdc/"
+    },
+    "1a61b2d2983f6ed8": {
+      "first_seen": "2026-12-08",
+      "url": "https://www.ecowas.int/ecowas-preliminary-declaration-on-the-gambia-presidential-election-held-on-5-december-2026/"
     },
     "1bb73b9c56352a62": {
       "first_seen": "2026-11-28",
@@ -805,6 +809,10 @@
       "first_seen": "2026-12-02",
       "url": "https://smartafrica.org/smart-africa-and-digital-impact-alliance-launch-the-ai-leaders-collective-to-turn-africas-ai-priorities-into-action/"
     },
+    "57ac6d742c076e93": {
+      "first_seen": "2026-12-08",
+      "url": "https://www.wahooas.org/web-ooas/news/waho-and-afd-commit-eu447-million-bring-health-services-closer-communities-west-africa"
+    },
     "57c829c52aa97a12": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261113/mise-en-oeuvre-de-la-campagne-africaeducatesher-visite-de-terrain-de-lua"
@@ -917,6 +925,10 @@
       "first_seen": "2026-11-15",
       "url": "http://www.afro.who.int/sites/default/files/2018-05/Revised%20terms%20of%20reference.pdf"
     },
+    "642803a1e10c4f35": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/documents/20261208/state-technology-facilitated-violence-against-women-and-girls-africa-exploring"
+    },
     "644696d86d461fce": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/documents/20260814/african-union-guidelines-collection-and-utilization-quality-administrative-sata"
@@ -936,6 +948,10 @@
     "66c68e64e74e0f1e": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261111/auc-chairperson-morning-received-he-dr-nkosazana-dlamini-zuma"
+    },
+    "6a114027c8835dd4": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/newsevents/20261208/fourth-africa-turkiye-partnership-summit"
     },
     "6a19aeefdd13e008": {
       "first_seen": "2026-11-15",
@@ -1020,6 +1036,10 @@
     "747a9b7cb1d6db88": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/document/africa-blue-economy-accelator-programme-youth-and-women"
+    },
+    "74e2471e8c8f235e": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/pressreleases/20261208/auc-chairperson-slovak-foreign-minister-discuss-strengthening-africa"
     },
     "7555015d05a6c72a": {
       "first_seen": "2026-11-16",
@@ -1181,6 +1201,10 @@
       "first_seen": "2026-11-24",
       "url": "https://www.ecowas.int/the-president-of-the-republic-of-cote-divoire-receives-the-president-of-the-ecowas-commission/"
     },
+    "8a69092968469dca": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/pressreleases/20261208/african-union-un-women-and-spotlight-initiative-launch-landmark-policy-brief"
+    },
     "8b3e87ade800756c": {
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/speeches/20261124/opening-statement-harsen-nyambe-nyambe"
@@ -1241,6 +1265,10 @@
       "first_seen": "2026-12-03",
       "url": "https://khub.africacdc.org/browse/authors"
     },
+    "9014a984f941960b": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/decisions/second-africa-caricom-summit-addis-ababa-declaration-transcontinental-partnership-pursuit"
+    },
     "908c9a5425f3d18b": {
       "first_seen": "2026-11-20",
       "url": "https://khub.africacdc.org/browse/authors"
@@ -1292,6 +1320,10 @@
     "97dcf9d65493b731": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/who-and-africa-cdc-declare-the-2026-ebola-disease-outbreak-a-public-health-emergency"
+    },
+    "980f59d030eea441": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/documents/20261208/state-technology-facilitated-violence-against-women-and-girls-africa-exploring"
     },
     "981999fb4e142138": {
       "first_seen": "2026-11-15",
@@ -1765,6 +1797,10 @@
       "first_seen": "2026-11-27",
       "url": "https://au.int/en/pressreleases/20261126/algeria-develops-national-strategy-cut-methane-emissions-afrec-convenes"
     },
+    "dac897dde5a80436": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/pressreleases/20261208/african-group-retreat-enhancing-efficiency-african-group-coordination"
+    },
     "db2c1b4554fe36c5": {
       "first_seen": "2026-11-17",
       "url": "https://www.ecowas.int/ecowas-legal-advisers-convene-in-banjul-to-prepare-legal-instruments-for-the-end-of-year-2026-statutory-meetings-and-strengthen-community-law-and-institutional-cooperation/"
@@ -1828,6 +1864,10 @@
     "e1c3b367e184bac7": {
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/en/news/press-releases/2026-10-23/young-people-called-shape-africas-democratic-future"
+    },
+    "e20370cf85284812": {
+      "first_seen": "2026-12-08",
+      "url": "https://au.int/en/speeches/20261203/auc-deputy-chairperson-engagement-au-board-external-auditors"
     },
     "e20f735e32567842": {
       "first_seen": "2026-11-15",
@@ -1912,6 +1952,10 @@
     "ee63d2c42faf4606": {
       "first_seen": "2026-11-17",
       "url": "https://ecosocc.au.int/index.php/en/news/updates/2026-02-18/securing-sustainable-water-and-sanitation-africa"
+    },
+    "ee8227f342ffac81": {
+      "first_seen": "2026-12-08",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "eef501f4c4d5397e": {
       "first_seen": "2026-11-15",
