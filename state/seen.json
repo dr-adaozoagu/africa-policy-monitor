@@ -1,79 +1,79 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-08T19:00:53+00:00",
+      "checked": "2026-12-09T21:39:49+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-08T19:01:01+00:00",
+      "checked": "2026-12-09T21:39:58+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-08T19:00:50+00:00",
+      "checked": "2026-12-09T21:39:46+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-08T19:01:05+00:00",
+      "checked": "2026-12-09T21:40:02+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-08T19:00:38+00:00",
+      "checked": "2026-12-09T21:39:34+00:00",
       "etag": null,
-      "last_modified": "Tue, 08 Dec 2026 19:00:37 GMT"
+      "last_modified": "Wed, 09 Dec 2026 21:38:09 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-08T19:00:43+00:00",
+      "checked": "2026-12-09T21:39:39+00:00",
       "etag": null,
-      "last_modified": "Tue, 08 Dec 2026 18:46:35 GMT"
+      "last_modified": "Wed, 09 Dec 2026 21:29:06 GMT"
     },
     "au-press": {
-      "checked": "2026-12-08T19:00:35+00:00",
+      "checked": "2026-12-09T21:39:32+00:00",
       "etag": null,
-      "last_modified": "Tue, 08 Dec 2026 19:00:20 GMT"
+      "last_modified": "Wed, 09 Dec 2026 21:30:37 GMT"
     },
     "cphia": {
-      "checked": "2026-12-08T19:01:09+00:00",
+      "checked": "2026-12-09T21:40:07+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-08T19:00:46+00:00",
+      "checked": "2026-12-09T21:39:42+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecowas-news": {
-      "checked": "2026-12-08T19:01:15+00:00",
+      "checked": "2026-12-09T21:40:12+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-07T20:10:52+00:00",
-      "etag": "W/\"42d5b7a17087af471a3a82157a97af70\"",
+      "checked": "2026-12-09T21:41:10+00:00",
+      "etag": "W/\"0038f92a4a859e251550df966d38a76e\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-08T19:01:36+00:00",
+      "checked": "2026-12-09T21:41:04+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-08T19:01:20+00:00",
+      "checked": "2026-12-09T21:40:18+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-08T19:01:26+00:00",
-      "etag": "\"1796734397-gzip\"",
-      "last_modified": "Tue, 08 Dec 2026 12:53:17 GMT"
+      "checked": "2026-12-09T21:40:23+00:00",
+      "etag": "\"1796819858-gzip\"",
+      "last_modified": "Wed, 09 Dec 2026 12:37:38 GMT"
     },
     "who-gb": {
-      "checked": "2026-11-30T19:42:20+00:00",
-      "etag": "\"0823b15aa80dd1:0\"",
-      "last_modified": "Mon, 30 Nov 2026 09:06:28 GMT"
+      "checked": "2026-12-09T21:40:21+00:00",
+      "etag": "\"80c49dbdd587dd1:0\"",
+      "last_modified": "Wed, 09 Dec 2026 12:06:37 GMT"
     }
   },
   "seen": {
@@ -116,6 +116,10 @@
     "038210533f7077e6": {
       "first_seen": "2026-11-16",
       "url": "https://www.ecowas.int/development-partners-reiterate-their-commitment-to-continue-collaborating-with-ecowas-and-ecreee/"
+    },
+    "03ae41e88e32887f": {
+      "first_seen": "2026-12-09",
+      "url": "https://au.int/en/pressreleases/20261208/au-cieffa-and-benin-open-national-training-gender-responsive-education"
     },
     "042c2f8b5dcb723c": {
       "first_seen": "2026-11-23",
@@ -336,6 +340,10 @@
     "1e706c3db40d19d5": {
       "first_seen": "2026-12-07",
       "url": "https://www.ecowas.int/ecowas-commission-president-general-birame-diop-received-in-audience-by-guineas-president-mamadi-doumbouya-as-part-of-his-regional-tour-of-ecowas-member-states/"
+    },
+    "1e8bfa626b90ffc3": {
+      "first_seen": "2026-12-09",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "1ea6af558a16b191": {
       "first_seen": "2026-11-18",
@@ -573,6 +581,10 @@
       "first_seen": "2026-11-29",
       "url": "https://www.ecowas.int/ecowas-statement-on-the-extension-of-the-transition-timetable-in-the-republic-of-guinea-bissau/"
     },
+    "3a60ef54a4c436ad": {
+      "first_seen": "2026-12-09",
+      "url": "https://au.int/en/afdd2026"
+    },
     "3a7a924634cd12a6": {
       "first_seen": "2026-11-15",
       "url": "https://cphia.africacdc.org/programme?session=18"
@@ -740,6 +752,10 @@
     "4e2139d90a4580e5": {
       "first_seen": "2026-11-26",
       "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "4eef9821673c7f21": {
+      "first_seen": "2026-12-09",
+      "url": "https://au.int/en/documents/20261208/brief-state-technology-facilitated-violence-against-women-and-girls"
     },
     "4fa3e25a2fbd3cc6": {
       "first_seen": "2026-12-07",
@@ -1233,6 +1249,10 @@
       "first_seen": "2026-12-02",
       "url": "https://www.ecowas.int/remain-committed-and-loyal-to-the-na-force-commander-urges-newly-promoted-nigcoy-5-personnel/"
     },
+    "8d45ff4ab980c16b": {
+      "first_seen": "2026-12-09",
+      "url": "https://au.int/en/documents/20261208/brief-state-technology-facilitated-violence-against-women-and-girls"
+    },
     "8d4d0d87a3619be1": {
       "first_seen": "2026-11-20",
       "url": "https://au.int/en/pressreleases/20261120/chairperson-receives-ambassador-qatar"
@@ -1460,6 +1480,10 @@
     "ab932de3f0ec12c9": {
       "first_seen": "2026-11-18",
       "url": "https://au.int/en/speeches/20261117/statement-harsen-nyambe-nyambe-director-sustainable-environment-and-blue-economy"
+    },
+    "abacefede6512b95": {
+      "first_seen": "2026-12-09",
+      "url": "https://au.int/en/pressreleases/20261209/au-commission-chairperson-receives-letters-credence-finlands-ambassador"
     },
     "ac60bf7b927f1d01": {
       "first_seen": "2026-11-15",
@@ -2036,6 +2060,14 @@
     "f70839c385a18541": {
       "first_seen": "2026-11-26",
       "url": "https://au.int/en/pressreleases/20261126/advancing-peace-and-security"
+    },
+    "f71b9990311e47a0": {
+      "first_seen": "2026-12-09",
+      "url": "https://au.int/en/pressreleases/20261209/auc-chairperson-receives-letters-credence-ambassador-malta"
+    },
+    "f7d57ae2e741f854": {
+      "first_seen": "2026-12-09",
+      "url": "https://au.int/en/pressreleases/20261209/auc-chairperson-congratulates-he-adama-barrow-his-re-election-president"
     },
     "f86f1ed9eafeff90": {
       "first_seen": "2026-11-15",
