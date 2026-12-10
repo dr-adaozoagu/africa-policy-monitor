@@ -1,15 +1,17 @@
-# Index discovery scan — 2026-12-09T21:41:12+00:00
+# Index discovery scan — 2026-12-10T23:30:24+00:00
 
 Candidates require primary-page verification. Newly discovered does not mean newly published. Retitled does not mean substantively revised.
 
 ## Candidates
-No new or retitled matching links detected on successfully checked, previously baselined indexes. This does not establish absence of policy developments.
+
+- Africa CDC — AWiDH Guidelines for Gender Mainstreaming in National Digital Health Strategies in Africa (newly discovered candidate)
+  https://africacdc.org/download/awidh-guidelines-for-gender-mainstreaming-in-national-digital-health-strategies-in-africa
 
 ## Coverage
 12/13 sources fetched; 0 new baselines.
 
-- AU: ok; 1 matching links. 
-- Africa CDC: ok; 0 matching links. 
+- AU: ok; 0 matching links. 
+- Africa CDC: ok; 1 matching links. 
 - Africa CDC events: ok; 0 matching links. 
 - ECOWAS: ok; 0 matching links. 
 - WAHO: ok; 1 matching links. 
