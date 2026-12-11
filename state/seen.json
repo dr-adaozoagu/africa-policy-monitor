@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-10T23:29:27+00:00",
+      "checked": "2026-12-11T23:54:24+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-10T23:29:36+00:00",
+      "checked": "2026-12-11T23:54:32+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-10T23:29:24+00:00",
+      "checked": "2026-12-11T23:54:20+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-10T23:29:40+00:00",
+      "checked": "2026-12-11T23:54:36+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-10T23:29:13+00:00",
+      "checked": "2026-12-11T23:54:09+00:00",
       "etag": null,
-      "last_modified": "Thu, 10 Dec 2026 23:19:05 GMT"
+      "last_modified": "Fri, 11 Dec 2026 23:36:29 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-10T23:29:17+00:00",
+      "checked": "2026-12-11T23:54:14+00:00",
       "etag": null,
-      "last_modified": "Thu, 10 Dec 2026 23:15:46 GMT"
+      "last_modified": "Fri, 11 Dec 2026 23:54:13 GMT"
     },
     "au-press": {
-      "checked": "2026-12-10T23:29:10+00:00",
+      "checked": "2026-12-11T23:54:06+00:00",
       "etag": null,
-      "last_modified": "Thu, 10 Dec 2026 23:15:28 GMT"
+      "last_modified": "Fri, 11 Dec 2026 23:46:04 GMT"
     },
     "cphia": {
-      "checked": "2026-12-10T23:29:44+00:00",
+      "checked": "2026-12-11T23:54:40+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-10T23:29:20+00:00",
-      "etag": "\"1796945360-gzip\"",
-      "last_modified": "Thu, 10 Dec 2026 23:29:20 GMT"
+      "checked": "2026-12-11T23:54:16+00:00",
+      "etag": "\"1797033256-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 23:54:16 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-10T23:29:49+00:00",
+      "checked": "2026-12-11T23:54:48+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-10T23:30:22+00:00",
-      "etag": "W/\"61414105373139ce406aff15368ddcf0\"",
+      "checked": "2026-12-11T23:55:17+00:00",
+      "etag": "W/\"0038f92a4a859e251550df966d38a76e\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-10T23:30:16+00:00",
+      "checked": "2026-12-11T23:55:11+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-10T23:29:55+00:00",
+      "checked": "2026-12-11T23:54:53+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-10T23:30:01+00:00",
-      "etag": "\"1796940427-gzip\"",
-      "last_modified": "Thu, 10 Dec 2026 22:07:07 GMT"
+      "checked": "2026-12-11T23:54:58+00:00",
+      "etag": "\"1797017475-gzip\"",
+      "last_modified": "Fri, 11 Dec 2026 19:31:15 GMT"
     },
     "who-gb": {
       "checked": "2026-12-10T23:29:59+00:00",
@@ -133,6 +133,10 @@
       "first_seen": "2026-11-24",
       "url": "https://www.ecowas.int/the-president-of-the-ecowas-commission-calls-for-greater-synergy-between-the-communitys-institutions-in-cote-divoire/"
     },
+    "058f327f874d6e47": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/documents/20261210/africa-common-position-and-priorities-resilient-africa-sustainable-water"
+    },
     "05faa5eccd8f9359": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/speeches/20261114/statement-auc-commissioner-arbe-ministerial-segment-africa-day-cop31"
@@ -192,6 +196,10 @@
     "0bac175ec7f755bc": {
       "first_seen": "2026-11-15",
       "url": "https://smartafrica.org/zimbabwe-elected-chair-of-cmict-as-smart-africa-welcomes-new-member-states/"
+    },
+    "0baef330a14a420c": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/documents/20261210/africa-common-position-and-priorities-resilient-africa-sustainable-water"
     },
     "0bdbfbd4b309d21e": {
       "first_seen": "2026-11-17",
@@ -340,6 +348,10 @@
     "1bb73b9c56352a62": {
       "first_seen": "2026-11-28",
       "url": "https://www.ecowas.int/force-commander-cote-divoire-contingent-receive-ecowas-peacekeeping-medals-in-guinea-bissau/"
+    },
+    "1bc624225b764b18": {
+      "first_seen": "2026-12-11",
+      "url": "https://africacdc.org/news-item/communique-continuation-of-the-16th-ordinary-meeting-of-the-africa-cdc-governing-board/"
     },
     "1d114b579ffd57e8": {
       "first_seen": "2026-11-18",
@@ -741,6 +753,10 @@
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/clade-ib-mpox-outbreak-kenya-july-2024-february-2025"
     },
+    "4abefc4d4ba4f8b4": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.ecowas.int/ecowas-resident-representative-office-in-liberia-hosts-annual-ecowas-high-school-quizzing-competition-to-conclude-ecowas-51/"
+    },
     "4c1d99c385bd0c2c": {
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/node/697"
@@ -756,6 +772,10 @@
     "4d164d0865f34a96": {
       "first_seen": "2026-11-15",
       "url": "https://apps.who.int/gb/ebwha/pdf_files/EB160/B160_POW4_en.pdf"
+    },
+    "4d5b73f190aaf191": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/pressreleases/20261211/auc-strengthens-institutional-capacity-new-passport-production-facility"
     },
     "4daa45a020b88be4": {
       "first_seen": "2026-11-24",
@@ -776,6 +796,10 @@
     "4fa3e25a2fbd3cc6": {
       "first_seen": "2026-12-07",
       "url": "https://www.wahooas.org/web-ooas/publication/forecasting-demand-lassa-fever-vaccines"
+    },
+    "503c6e26a385d250": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/speeches/20261209/talking-points-side-event-water-responsive-urbanism-africas-secondary-cities"
     },
     "507ba56ff9b2f458": {
       "first_seen": "2026-11-27",
@@ -1021,6 +1045,10 @@
       "first_seen": "2026-11-15",
       "url": "https://extranet.who.int/nonstateactorsstatements/"
     },
+    "6ce74f7edfc8e2fd": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/pressreleases/20261211/au-commission-chairperson-receives-credentials-ambassador-austria"
+    },
     "6d42c2f618d472b0": {
       "first_seen": "2026-11-28",
       "url": "https://au.int/en/pressreleases/20261125/auc-advances-regulatory-and-institutional-readiness-continental-electricity"
@@ -1081,6 +1109,10 @@
       "first_seen": "2026-11-29",
       "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2023"
     },
+    "7595bd8f993da1db": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/speeches/20261210/deputy-chairperson-high-level-donor-engagement-platform-au-peace-fund"
+    },
     "76013bec22fd9e84": {
       "first_seen": "2026-11-17",
       "url": "https://africacdc.org/news-item/cphia-2026-african-leaders-to-convene-in-addis-ababa-to-advance-health-security-and-sovereignty/"
@@ -1100,6 +1132,10 @@
     "7825ff599b95e378": {
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/en/news/press-releases/2026-04-30/ecosocc-briefs-cerd-unga-resolution-racialized-chattel-enslavement"
+    },
+    "7882f068e325c07b": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/pressreleases/20261210/africa-launches-common-position-and-priorities-water-2026-un-water"
     },
     "788bb60cac8fcadb": {
       "first_seen": "2026-11-25",
@@ -1436,6 +1472,10 @@
     "9f7b02be7cdbf538": {
       "first_seen": "2026-11-17",
       "url": "https://au.int/en/pressreleases/20261116/lua-cieffa-effectue-une-visite-devaluation-au-tchad-africaeducatesher"
+    },
+    "9f9bf39fd254f516": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/speeches/20261209/talking-points-presidential-event-climate-resilience-water-investment-he-moses"
     },
     "a0c7c565c78d3a77": {
       "first_seen": "2026-11-17",
@@ -1881,6 +1921,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/documents/20261111/22nd-extraordinary-summit-media-accreditation-form"
     },
+    "dddd00460e2df7bb": {
+      "first_seen": "2026-12-11",
+      "url": "https://www.wahooas.org/web-ooas/index.php/publication/forecasting-demand-lassa-fever-vaccines"
+    },
     "de67b971e3636f33": {
       "first_seen": "2026-11-15",
       "url": "https://cphia.africacdc.org/resources/hotels"
@@ -1988,6 +2032,10 @@
     "e96bd5054527431a": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261109/african-union-and-uganda-officially-signs-host-agreement-african"
+    },
+    "e9bcbda56dc48983": {
+      "first_seen": "2026-12-11",
+      "url": "https://au.int/en/pressreleases/20261211/deputy-chairperson-conducted-official-site-visit-au-baby-care-centre"
     },
     "eab1a8e2c853a62a": {
       "first_seen": "2026-11-15",
