@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-11T23:54:24+00:00",
+      "checked": "2026-12-12T22:42:14+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-11T23:54:32+00:00",
+      "checked": "2026-12-12T22:42:23+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-11T23:54:20+00:00",
+      "checked": "2026-12-12T22:42:10+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-11T23:54:36+00:00",
+      "checked": "2026-12-12T22:42:27+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-11T23:54:09+00:00",
+      "checked": "2026-12-12T22:41:59+00:00",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 23:36:29 GMT"
+      "last_modified": "Sat, 12 Dec 2026 22:37:13 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-11T23:54:14+00:00",
+      "checked": "2026-12-12T22:42:03+00:00",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 23:54:13 GMT"
+      "last_modified": "Sat, 12 Dec 2026 22:24:21 GMT"
     },
     "au-press": {
-      "checked": "2026-12-11T23:54:06+00:00",
+      "checked": "2026-12-12T22:41:56+00:00",
       "etag": null,
-      "last_modified": "Fri, 11 Dec 2026 23:46:04 GMT"
+      "last_modified": "Sat, 12 Dec 2026 22:17:17 GMT"
     },
     "cphia": {
-      "checked": "2026-12-11T23:54:40+00:00",
+      "checked": "2026-12-12T22:42:31+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-11T23:54:16+00:00",
-      "etag": "\"1797033256-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 23:54:16 GMT"
+      "checked": "2026-12-12T22:42:06+00:00",
+      "etag": "\"1797115326-gzip\"",
+      "last_modified": "Sat, 12 Dec 2026 22:42:06 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-11T23:54:48+00:00",
+      "checked": "2026-12-12T22:42:36+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-11T23:55:17+00:00",
-      "etag": "W/\"0038f92a4a859e251550df966d38a76e\"",
+      "checked": "2026-12-12T22:43:04+00:00",
+      "etag": "W/\"1f93d20e263d246f25062b2ed861dc27\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-11T23:55:11+00:00",
+      "checked": "2026-12-12T22:42:58+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-11T23:54:53+00:00",
+      "checked": "2026-12-12T22:42:42+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-11T23:54:58+00:00",
-      "etag": "\"1797017475-gzip\"",
-      "last_modified": "Fri, 11 Dec 2026 19:31:15 GMT"
+      "checked": "2026-12-12T22:42:48+00:00",
+      "etag": "\"1797106679-gzip\"",
+      "last_modified": "Sat, 12 Dec 2026 20:17:59 GMT"
     },
     "who-gb": {
       "checked": "2026-12-10T23:29:59+00:00",
@@ -673,6 +673,10 @@
       "first_seen": "2026-11-24",
       "url": "https://www.ecowas.int/single-currency-ecowas-calls-for-decisive-action-to-ensure-a-phased-launch-of-the-eco-from-2027/"
     },
+    "40921e6fb6480d21": {
+      "first_seen": "2026-12-12",
+      "url": "https://www.ecowas.int/10th-world-conference-on-obstetric-fistula-ecowas-mobilizes-its-highest-authorities-to-accelerate-the-elimination-of-fistula-in-the-region/"
+    },
     "40c43151cb7c075f": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/mpox-in-africa-funding-cuts-and-delayed-global-actions-fuelling-new-epicentres"
@@ -768,6 +772,10 @@
     "4c70e76968f92e14": {
       "first_seen": "2026-11-22",
       "url": "https://au.int/en/pressreleases/20261122/auc-chairperson-congratulates-ethiopia-its-election-icao-council"
+    },
+    "4cf2c4ae104ccb80": {
+      "first_seen": "2026-12-12",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "4d164d0865f34a96": {
       "first_seen": "2026-11-15",
@@ -1076,6 +1084,10 @@
     "71ad4ac986e499e9": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/documents/20260801/auc-chairperson-engagements-july-2026"
+    },
+    "7291e548285699ba": {
+      "first_seen": "2026-12-12",
+      "url": "https://au.int/en/pressreleases/20261210/au-and-african-group-honour-un-secretary-general-antonio-guterres-farewell"
     },
     "730b476acaa6b5e2": {
       "first_seen": "2026-11-27",
@@ -1960,6 +1972,10 @@
     "e11dbce331fc6d28": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/africa-cdc-who-launch-of-the-continental-preparedness-and-response-plan-for-ebola"
+    },
+    "e18f9f48f5fd4124": {
+      "first_seen": "2026-12-12",
+      "url": "https://africacdc.org/news-item/africa-cdc-and-partners-call-for-urgent-action-to-end-childhood-lead-poisoning-in-africa/"
     },
     "e1c3b367e184bac7": {
       "first_seen": "2026-11-15",
