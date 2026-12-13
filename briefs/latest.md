@@ -1,4 +1,4 @@
-# Index discovery scan — 2026-12-12T22:43:06+00:00
+# Index discovery scan — 2026-12-13T22:13:22+00:00
 
 Candidates require primary-page verification. Newly discovered does not mean newly published. Retitled does not mean substantively revised.
 
@@ -20,4 +20,4 @@ No new or retitled matching links detected on successfully checked, previously b
 - ECCAS: ok; 0 matching links. 
 - UMA: ok; 0 matching links. 
 - WHO AFRO: ok; 0 matching links. 
-- DTH-Lab: ok; 1 matching links. 
+- DTH-Lab: ok; 0 matching links. 
