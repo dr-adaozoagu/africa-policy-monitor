@@ -1,4 +1,4 @@
-# Index discovery scan — 2026-12-13T22:13:22+00:00
+# Index discovery scan — 2026-12-15T02:37:56+00:00
 
 Candidates require primary-page verification. Newly discovered does not mean newly published. Retitled does not mean substantively revised.
 
