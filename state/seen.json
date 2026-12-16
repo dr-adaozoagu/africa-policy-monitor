@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-15T02:37:07+00:00",
+      "checked": "2026-12-16T02:37:37+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-15T02:37:16+00:00",
+      "checked": "2026-12-16T02:37:45+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-15T02:37:04+00:00",
+      "checked": "2026-12-16T02:37:33+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-15T02:37:20+00:00",
+      "checked": "2026-12-16T02:37:49+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-15T02:36:52+00:00",
+      "checked": "2026-12-16T02:37:22+00:00",
       "etag": null,
-      "last_modified": "Tue, 15 Dec 2026 02:36:51 GMT"
+      "last_modified": "Wed, 16 Dec 2026 02:37:11 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-15T02:36:57+00:00",
+      "checked": "2026-12-16T02:37:27+00:00",
       "etag": null,
-      "last_modified": "Tue, 15 Dec 2026 02:36:56 GMT"
+      "last_modified": "Wed, 16 Dec 2026 02:37:26 GMT"
     },
     "au-press": {
-      "checked": "2026-12-15T02:36:49+00:00",
+      "checked": "2026-12-16T02:37:19+00:00",
       "etag": null,
-      "last_modified": "Tue, 15 Dec 2026 02:31:32 GMT"
+      "last_modified": "Wed, 16 Dec 2026 02:30:12 GMT"
     },
     "cphia": {
-      "checked": "2026-12-15T02:37:25+00:00",
+      "checked": "2026-12-16T02:37:54+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-15T02:37:00+00:00",
-      "etag": "\"1797302219-gzip\"",
-      "last_modified": "Tue, 15 Dec 2026 02:36:59 GMT"
+      "checked": "2026-12-16T02:37:30+00:00",
+      "etag": "\"1797388649-gzip\"",
+      "last_modified": "Wed, 16 Dec 2026 02:37:29 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-15T02:37:29+00:00",
+      "checked": "2026-12-16T02:38:00+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -56,19 +56,19 @@
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-15T02:37:49+00:00",
+      "checked": "2026-12-16T02:38:19+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-15T02:37:35+00:00",
+      "checked": "2026-12-16T02:38:05+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-15T02:37:41+00:00",
-      "etag": "\"1797266226-gzip\"",
-      "last_modified": "Mon, 14 Dec 2026 16:37:06 GMT"
+      "checked": "2026-12-16T02:38:12+00:00",
+      "etag": "\"1797346234-gzip\"",
+      "last_modified": "Tue, 15 Dec 2026 14:50:34 GMT"
     },
     "who-gb": {
       "checked": "2026-12-15T02:37:38+00:00",
@@ -309,6 +309,10 @@
       "first_seen": "2026-11-15",
       "url": "https://apps.who.int/gb/ebwha/pdf_files/EB160/B160_POW1_en.pdf"
     },
+    "145793800ce84350": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/pressreleases/20261211/afrec-concludes-first-level-2-methane-mitigation-training-nigerian-oil-and"
+    },
     "149146a1a0e72de5": {
       "first_seen": "2026-12-05",
       "url": "https://khub.africacdc.org/browse/authors"
@@ -409,6 +413,10 @@
       "first_seen": "2026-11-27",
       "url": "https://au.int/en/pressreleases/20261127/auc-chairperson-calls-commitment-advance-peace-southsudan"
     },
+    "21f21d47b6770cbe": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/pressreleases/20261215/auc-chairperson-received-president-donald-j-trump-g20-leaders-summit"
+    },
     "2227e72925b0b28d": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/decisions/decisions-forty-sixth-ordinary-session-executive-council"
@@ -456,6 +464,10 @@
     "274fd08f1fb5474b": {
       "first_seen": "2026-11-24",
       "url": "https://au.int/en/pressreleases/20261123/african-union-strengthens-procurement-oversight-and-governance-through-ipc"
+    },
+    "27a58fc9e9def374": {
+      "first_seen": "2026-12-16",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "286aa5003512431f": {
       "first_seen": "2026-11-17",
@@ -709,6 +721,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261111/auc-chairperson-received-un-special-rep-drc-and-special-envoy-great-lakes"
     },
+    "440245961b5839ec": {
+      "first_seen": "2026-12-16",
+      "url": "https://khub.africacdc.org/records/resource/continental-knowledge-management-portal-framework"
+    },
     "440b9250e14378c0": {
       "first_seen": "2026-11-19",
       "url": "https://www.wahooas.org/web-ooas/index.php/news/waho-supports-training-institutions-implementing-ecowas-curricula-herbal-and-traditional"
@@ -764,6 +780,10 @@
     "49cdea76b8551914": {
       "first_seen": "2026-11-16",
       "url": "https://au.int/en/pressreleases/20261116/auc-chairperson-reaffirmed-youth-empowerment-strategic-priority"
+    },
+    "4a21945e32928ec9": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/pressreleases/20261215/african-scientists-call-integration-indigenous-knowledge-and-modern-science"
     },
     "4a79f6ed52c5aa40": {
       "first_seen": "2026-11-15",
@@ -977,6 +997,10 @@
       "first_seen": "2026-11-26",
       "url": "https://au.int/en/pressreleases/20261126/auc-chairperson-statement-tragic-truck-fire-giza-egypt"
     },
+    "61a1e7c8884f9f1b": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/pressreleases/20261215/african-union-and-partners-harness-artificial-intelligence-strengthen-multi"
+    },
     "62036010e27c37fd": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/emergence-of-a-more-virulent-clade-of-mpox-in-africa-learning-from-history-and-charting-a-path-forward"
@@ -1108,6 +1132,10 @@
     "6ebf45023799fb67": {
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/index.php/en/news/press-releases/2026-04-30/ecosocc-briefs-cerd-unga-resolution-racialized-chattel-enslavement"
+    },
+    "6f6f528750895ffc": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/speeches/20261210/talking-points-high-level-event-launch-africa-common-position-and-priorities-2026"
     },
     "7123f0b557a637e6": {
       "first_seen": "2026-11-15",
@@ -1557,6 +1585,10 @@
       "first_seen": "2026-12-10",
       "url": "https://au.int/en/newsevents/20261210/fourth-joint-meeting-african-union-committee-experts-reparations-aucer-and"
     },
+    "a24a4d4834f4a25d": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.ecowas.int/final-communique-seventieth-70th-ordinary-session-of-the-ecowas-authority-of-heads-of-state-and-government/"
+    },
     "a372824c92638d73": {
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/index.php/en/node/571"
@@ -1592,6 +1624,10 @@
     "a700f8c95ab60004": {
       "first_seen": "2026-11-30",
       "url": "https://www.ecowas.int/ecowas-strengthens-institutional-capacity-to-turn-disability-inclusion-commitments-into-action/"
+    },
+    "a7969fcfa1a1e065": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/pressreleases/20261211/au-peace-fund-board-trustees-holds-30th-statutory-meeting-advance-financing"
     },
     "a7bd0f4772175249": {
       "first_seen": "2026-11-15",
@@ -1788,6 +1824,10 @@
     "c31541476e79d406": {
       "first_seen": "2026-11-23",
       "url": "https://au.int/en/newsevents/20261123/training-workshop-early-warning-systems-artificial-intelligence-ai-and"
+    },
+    "c5b68ba1b0b6b948": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/pressreleases/20261214/au-and-africa-global-brief-global-town-hall-strengthen-diaspora-partnership"
     },
     "c61ed7ffa9bac49b": {
       "first_seen": "2026-11-15",
@@ -2000,6 +2040,10 @@
     "dddd00460e2df7bb": {
       "first_seen": "2026-12-11",
       "url": "https://www.wahooas.org/web-ooas/index.php/publication/forecasting-demand-lassa-fever-vaccines"
+    },
+    "de08a1c751f7801c": {
+      "first_seen": "2026-12-16",
+      "url": "https://africacdc.org/news-item/a-bunia-en-republique-democratique-du-congo-des-journalistes-sengagent-a-informer-pour-sauver-des-vies-face-a-ebola/"
     },
     "de67b971e3636f33": {
       "first_seen": "2026-11-15",
