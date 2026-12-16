@@ -1,13 +1,8 @@
 # Africa policy signal note — 2026-12-16
 
-1 new item(s) across the source register. Ranked by how close the source sits to a decision, how many DTH-Lab workstreams it touches, and whether the wording suggests a window that is still open.
+0 new item(s) across the source register. Ranked by how close the source sits to a decision, how many DTH-Lab workstreams it touches, and whether the wording suggests a window that is still open.
 
-## LOW
-
-**African Union and Partners Harness Artificial Intelligence to Strengthen Multi**  
-African Union — AU press releases  
-Workstreams: Digital, data and AI governance  
-<https://au.int/en/pressreleases/20261215/african-union-and-partners-harness-artificial-intelligence-strengthen-multi>
+No new items. The register was reachable and nothing changed.
 
 ---
 

@@ -1,14 +1,9 @@
-# Index discovery scan — 2026-12-16T02:38:27+00:00
+# Index discovery scan — 2026-12-16T17:33:53+00:00
 
 Candidates require primary-page verification. Newly discovered does not mean newly published. Retitled does not mean substantively revised.
 
 ## Candidates
-
-- AU — African Union and Partners Harness Artificial Intelligence to Strengthen Multi (newly discovered candidate)
-  https://au.int/en/pressreleases/20261215/african-union-and-partners-harness-artificial-intelligence-strengthen-multi
-
-- EAC — FEATURED NEWS — EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance (newly discovered candidate)
-  https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20
+No new or retitled matching links detected on successfully checked, previously baselined indexes. This does not establish absence of policy developments.
 
 ## Coverage
 12/13 sources fetched; 0 new baselines.

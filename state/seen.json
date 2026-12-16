@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-16T02:37:37+00:00",
+      "checked": "2026-12-16T17:33:02+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-16T02:37:45+00:00",
+      "checked": "2026-12-16T17:33:11+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-16T02:37:33+00:00",
+      "checked": "2026-12-16T17:32:58+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-16T02:37:49+00:00",
+      "checked": "2026-12-16T17:33:15+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-16T02:37:22+00:00",
+      "checked": "2026-12-16T17:32:47+00:00",
       "etag": null,
-      "last_modified": "Wed, 16 Dec 2026 02:37:11 GMT"
+      "last_modified": "Wed, 16 Dec 2026 17:32:46 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-16T02:37:27+00:00",
+      "checked": "2026-12-16T17:32:52+00:00",
       "etag": null,
-      "last_modified": "Wed, 16 Dec 2026 02:37:26 GMT"
+      "last_modified": "Wed, 16 Dec 2026 17:32:51 GMT"
     },
     "au-press": {
-      "checked": "2026-12-16T02:37:19+00:00",
+      "checked": "2026-12-16T17:32:44+00:00",
       "etag": null,
-      "last_modified": "Wed, 16 Dec 2026 02:30:12 GMT"
+      "last_modified": "Wed, 16 Dec 2026 17:30:32 GMT"
     },
     "cphia": {
-      "checked": "2026-12-16T02:37:54+00:00",
+      "checked": "2026-12-16T17:33:19+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-16T02:37:30+00:00",
-      "etag": "\"1797388649-gzip\"",
-      "last_modified": "Wed, 16 Dec 2026 02:37:29 GMT"
+      "checked": "2026-12-16T17:32:55+00:00",
+      "etag": "\"1797442374-gzip\"",
+      "last_modified": "Wed, 16 Dec 2026 17:32:54 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-16T02:38:00+00:00",
+      "checked": "2026-12-16T17:33:24+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -56,19 +56,19 @@
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-16T02:38:19+00:00",
+      "checked": "2026-12-16T17:33:46+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-16T02:38:05+00:00",
+      "checked": "2026-12-16T17:33:29+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-16T02:38:12+00:00",
-      "etag": "\"1797346234-gzip\"",
-      "last_modified": "Tue, 15 Dec 2026 14:50:34 GMT"
+      "checked": "2026-12-16T17:33:36+00:00",
+      "etag": "\"1797440199-gzip\"",
+      "last_modified": "Wed, 16 Dec 2026 16:56:39 GMT"
     },
     "who-gb": {
       "checked": "2026-12-15T02:37:38+00:00",
@@ -253,6 +253,10 @@
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/index.php/publication/strengthening-regional-cooperation-combat-lassa-fever-and-emerging-infectious-diseases"
     },
+    "0fe0e132d97f8ad1": {
+      "first_seen": "2026-12-16",
+      "url": "https://au.int/en/decisions/doral-declaration-african-union-g20-leaders-summit"
+    },
     "10108651e0833352": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/summit/mycm/8"
@@ -316,6 +320,10 @@
     "149146a1a0e72de5": {
       "first_seen": "2026-12-05",
       "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "1652455f4827a5e4": {
+      "first_seen": "2026-12-16",
+      "url": "https://africacdc.org/news-item/ghana-joins-the-african-pooled-procurement-mechanism-appm-strengthening-continental-drive-for-health-sovereignty/"
     },
     "1667af1d400cd0b4": {
       "first_seen": "2026-11-27",
@@ -384,6 +392,10 @@
     "1ea6af558a16b191": {
       "first_seen": "2026-11-18",
       "url": "https://au.int/en/pressreleases/20261118/ambassador-grenada-presents-credentials"
+    },
+    "1ee431acefdf1949": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.ecowas.int/ecowas-celebrates-staff-families-reaffirms-commitment-to-building-a-united-and-motivated-workforce/"
     },
     "1f4c1f7a910174a7": {
       "first_seen": "2026-11-16",
@@ -1453,6 +1465,10 @@
       "first_seen": "2026-11-17",
       "url": "https://ecosocc.au.int/index.php/en/documents/2026-02-11/2026-ecosocc-annual-procurement-plan"
     },
+    "936343a731950ed0": {
+      "first_seen": "2026-12-16",
+      "url": "https://khub.africacdc.org/browse/authors"
+    },
     "946f1b581ce46617": {
       "first_seen": "2026-11-15",
       "url": "https://www.afro.who.int/sites/default/files/RC%20docs/GRANTING%20ACCREDITATION%20TO%20REGIONAL%20NON-STATE%20ACTORS%20NOT%20IN%20OFFICIAL%20RELATIONS%20WITH%20W.pdf"
@@ -1472,6 +1488,10 @@
     "963ee0aea0daedb0": {
       "first_seen": "2026-11-15",
       "url": "https://cphia.africacdc.org/sponsorship"
+    },
+    "96b8e331f624f32f": {
+      "first_seen": "2026-12-16",
+      "url": "https://africacdc.org/news-item/institutional-response-to-recent-petitions-anonymous-correspondence-and-allegations-concerning-africa-cdc/"
     },
     "96cff2ec279c7e2a": {
       "first_seen": "2026-11-15",
@@ -1801,6 +1821,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/documents/20260924/tor-continental-logo-and-visual-identity-competition"
     },
+    "be9b49d3f73090a2": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.ecowas.int/ecowas-commission-strengthens-partnership-with-dangote-group-on-proposed-ecowas-staff-clinic/"
+    },
     "c068ad92de0bbd40": {
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/en/ecf"
@@ -1936,6 +1960,10 @@
     "d2a905cd92ff3a54": {
       "first_seen": "2026-11-20",
       "url": "https://www.ecowas.int/ecowas-vice-president-holds-high-level-consultations-with-un-deputy-secretary-general-to-advance-strategic-partnership/"
+    },
+    "d308a9781e4a2f84": {
+      "first_seen": "2026-12-16",
+      "url": "https://www.ecowas.int/ecowas-commission-convenes-stakeholders-roundtable-ahead-of-nigerias-2027-general-elections/"
     },
     "d31058cd648f58d5": {
       "first_seen": "2026-11-18",
