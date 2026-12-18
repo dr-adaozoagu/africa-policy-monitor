@@ -1,79 +1,79 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-17T13:43:33+00:00",
+      "checked": "2026-12-18T13:19:21+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-17T13:43:41+00:00",
+      "checked": "2026-12-18T13:19:29+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-17T13:43:29+00:00",
+      "checked": "2026-12-18T13:19:17+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-17T13:43:46+00:00",
+      "checked": "2026-12-18T13:19:33+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-17T13:43:17+00:00",
+      "checked": "2026-12-18T13:19:07+00:00",
       "etag": null,
-      "last_modified": "Thu, 17 Dec 2026 13:39:18 GMT"
+      "last_modified": "Fri, 18 Dec 2026 13:19:06 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-17T13:43:22+00:00",
+      "checked": "2026-12-18T13:19:11+00:00",
       "etag": null,
-      "last_modified": "Thu, 17 Dec 2026 13:34:32 GMT"
+      "last_modified": "Fri, 18 Dec 2026 13:15:41 GMT"
     },
     "au-press": {
-      "checked": "2026-12-17T13:43:15+00:00",
+      "checked": "2026-12-18T13:19:04+00:00",
       "etag": null,
-      "last_modified": "Thu, 17 Dec 2026 13:30:32 GMT"
+      "last_modified": "Fri, 18 Dec 2026 13:00:55 GMT"
     },
     "cphia": {
-      "checked": "2026-12-17T13:43:50+00:00",
+      "checked": "2026-12-18T13:19:37+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-17T13:43:25+00:00",
-      "etag": "\"1797515005-gzip\"",
-      "last_modified": "Thu, 17 Dec 2026 13:43:25 GMT"
+      "checked": "2026-12-18T13:19:14+00:00",
+      "etag": "\"1797599954-gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 13:19:14 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-17T13:43:54+00:00",
+      "checked": "2026-12-18T13:19:43+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-15T02:37:54+00:00",
-      "etag": "W/\"1f93d20e263d246f25062b2ed861dc27\"",
+      "checked": "2026-12-18T13:20:07+00:00",
+      "etag": "W/\"5d21fb1f4dcf45c9984bc36cfad10d7b\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-17T13:44:18+00:00",
+      "checked": "2026-12-18T13:20:02+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-17T13:44:00+00:00",
+      "checked": "2026-12-18T13:19:48+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-17T13:44:06+00:00",
-      "etag": "\"1797440199-gzip\"",
-      "last_modified": "Wed, 16 Dec 2026 16:56:39 GMT"
+      "checked": "2026-12-18T13:19:53+00:00",
+      "etag": "\"1797596430-gzip\"",
+      "last_modified": "Fri, 18 Dec 2026 12:20:30 GMT"
     },
     "who-gb": {
-      "checked": "2026-12-15T02:37:38+00:00",
-      "etag": "\"01237cc18cdd1:0\"",
-      "last_modified": "Mon, 14 Dec 2026 19:32:04 GMT"
+      "checked": "2026-12-18T13:19:51+00:00",
+      "etag": "\"0b9c7b8448edd1:0\"",
+      "last_modified": "Thu, 17 Dec 2026 16:36:10 GMT"
     }
   },
   "seen": {
@@ -1097,6 +1097,10 @@
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261111/auc-chairperson-morning-received-he-dr-nkosazana-dlamini-zuma"
     },
+    "67e91e17ffec0eda": {
+      "first_seen": "2026-12-18",
+      "url": "https://au.int/en/pressreleases/20261217/deputy-chairperson-received-he-mr-ren-hongbin-chairman-ccpit-and-ccoic"
+    },
     "6a114027c8835dd4": {
       "first_seen": "2026-12-08",
       "url": "https://au.int/en/newsevents/20261208/fourth-africa-turkiye-partnership-summit"
@@ -1821,6 +1825,10 @@
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/en/news"
     },
+    "bc8222b1c7df4ad0": {
+      "first_seen": "2026-12-18",
+      "url": "https://au.int/en/newsevents/20261218/sixth-ordinary-session-au-stc-public-service-local-government"
+    },
     "bcf08bbfd06676ee": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/documents/20260827/practical-guidelines-and-checklist-gender-responsive-labour-migration-policies"
@@ -1848,6 +1856,10 @@
     "be9b49d3f73090a2": {
       "first_seen": "2026-12-16",
       "url": "https://www.ecowas.int/ecowas-commission-strengthens-partnership-with-dangote-group-on-proposed-ecowas-staff-clinic/"
+    },
+    "c04b84b845af2197": {
+      "first_seen": "2026-12-18",
+      "url": "https://au.int/en/speeches/20261209/official-statement-he-amb-amma-twum-amoah-commissioner-health-humanitarian"
     },
     "c068ad92de0bbd40": {
       "first_seen": "2026-11-15",
@@ -2080,6 +2092,10 @@
     "dc03f76604ee90ae": {
       "first_seen": "2026-11-15",
       "url": "https://africacdc.org/news-item/six-months-on-accessing-hard-to-reach-communities-key-to-halting-ebola-outbreak/"
+    },
+    "dc8a19b3c570e1ef": {
+      "first_seen": "2026-12-18",
+      "url": "https://www.ecowas.int/obstetric-fistula-behind-every-woman-who-has-been-cured-lies-a-regained-sense-of-dignity/"
     },
     "dca6b74401f9efbc": {
       "first_seen": "2026-11-26",
