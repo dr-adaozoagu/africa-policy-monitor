@@ -1,79 +1,79 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-18T13:19:21+00:00",
+      "checked": "2026-12-19T12:43:49+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-18T13:19:29+00:00",
+      "checked": "2026-12-19T12:43:59+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-18T13:19:17+00:00",
+      "checked": "2026-12-19T12:43:45+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-18T13:19:33+00:00",
+      "checked": "2026-12-19T12:44:04+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-18T13:19:07+00:00",
+      "checked": "2026-12-19T12:43:34+00:00",
       "etag": null,
-      "last_modified": "Fri, 18 Dec 2026 13:19:06 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:33:38 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-18T13:19:11+00:00",
+      "checked": "2026-12-19T12:43:38+00:00",
       "etag": null,
-      "last_modified": "Fri, 18 Dec 2026 13:15:41 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:32:38 GMT"
     },
     "au-press": {
-      "checked": "2026-12-18T13:19:04+00:00",
+      "checked": "2026-12-19T12:43:31+00:00",
       "etag": null,
-      "last_modified": "Fri, 18 Dec 2026 13:00:55 GMT"
+      "last_modified": "Sat, 19 Dec 2026 12:30:23 GMT"
     },
     "cphia": {
-      "checked": "2026-12-18T13:19:37+00:00",
+      "checked": "2026-12-19T12:44:08+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-18T13:19:14+00:00",
-      "etag": "\"1797599954-gzip\"",
-      "last_modified": "Fri, 18 Dec 2026 13:19:14 GMT"
+      "checked": "2026-12-19T12:43:41+00:00",
+      "etag": "\"1797684221-gzip\"",
+      "last_modified": "Sat, 19 Dec 2026 12:43:41 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-18T13:19:43+00:00",
+      "checked": "2026-12-19T12:44:12+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-18T13:20:07+00:00",
-      "etag": "W/\"5d21fb1f4dcf45c9984bc36cfad10d7b\"",
+      "checked": "2026-12-19T12:44:39+00:00",
+      "etag": "W/\"ea1f0dae7d319f477b9f02af5dca68cd\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-18T13:20:02+00:00",
+      "checked": "2026-12-19T12:44:34+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-18T13:19:48+00:00",
+      "checked": "2026-12-19T12:44:18+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-18T13:19:53+00:00",
-      "etag": "\"1797596430-gzip\"",
-      "last_modified": "Fri, 18 Dec 2026 12:20:30 GMT"
+      "checked": "2026-12-19T12:44:23+00:00",
+      "etag": "\"1797679403-gzip\"",
+      "last_modified": "Sat, 19 Dec 2026 11:23:23 GMT"
     },
     "who-gb": {
-      "checked": "2026-12-18T13:19:51+00:00",
-      "etag": "\"0b9c7b8448edd1:0\"",
-      "last_modified": "Thu, 17 Dec 2026 16:36:10 GMT"
+      "checked": "2026-12-19T12:44:21+00:00",
+      "etag": "\"804272cf18edd1:0\"",
+      "last_modified": "Fri, 18 Dec 2026 13:10:37 GMT"
     }
   },
   "seen": {
@@ -365,6 +365,10 @@
       "first_seen": "2026-12-08",
       "url": "https://www.ecowas.int/ecowas-preliminary-declaration-on-the-gambia-presidential-election-held-on-5-december-2026/"
     },
+    "1a640a5ce1470afb": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.ecowas.int/strengthening-the-ecowas-african-union-partnership-permanent-representative-h-e-ambassador-abdou-kolley-received-in-audience-by-the-deputy-chairperson-of-the-au-commission-h-e-mrs-selma-h/"
+    },
     "1bb73b9c56352a62": {
       "first_seen": "2026-11-28",
       "url": "https://www.ecowas.int/force-commander-cote-divoire-contingent-receive-ecowas-peacekeeping-medals-in-guinea-bissau/"
@@ -565,6 +569,10 @@
       "first_seen": "2026-11-23",
       "url": "https://au.int/en/newsevents/20261123/15th-teacher-policy-dialogue-forum"
     },
+    "30dee6d3ad591722": {
+      "first_seen": "2026-12-19",
+      "url": "https://khub.africacdc.org/browse/authors"
+    },
     "31b9ac7257e3e82c": {
       "first_seen": "2026-12-10",
       "url": "https://au.int/en/newsevents/20261210/high-level-launch-africa-common-position-and-priorities"
@@ -580,6 +588,14 @@
     "3290ac8ea0d41638": {
       "first_seen": "2026-12-07",
       "url": "https://au.int/en/pressreleases/20261207/auc-chairperson-mourns-lives-lost-mauritania-calls-stronger-protection"
+    },
+    "32b0d13db9ea077f": {
+      "first_seen": "2026-12-19",
+      "url": "https://khub.africacdc.org/forums"
+    },
+    "33109cc676924327": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.ecowas.int/eco-2027-ecowas-reaffirms-its-unity-and-confirms-progress-in-advancing-the-regional-single-currency-process/"
     },
     "3356c215bedb00fc": {
       "first_seen": "2026-12-03",
@@ -937,6 +953,10 @@
       "first_seen": "2026-11-15",
       "url": "https://smartafrica.org/eaco-and-smart-africa-partner-to-accelerate-africas-digital-transformation-agenda/"
     },
+    "576577f458ae6f73": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.ecowas.int/food-safety-the-harmonised-sanitary-inspection-guide-and-its-annexes-validated-in-lome/"
+    },
     "57a5087c400d1224": {
       "first_seen": "2026-12-02",
       "url": "https://smartafrica.org/smart-africa-and-digital-impact-alliance-launch-the-ai-leaders-collective-to-turn-africas-ai-priorities-into-action/"
@@ -1080,6 +1100,10 @@
     "653320f00c55d59a": {
       "first_seen": "2026-11-17",
       "url": "https://ecosocc.au.int/index.php/en/news/press-releases/2026-04-30/ecosocc-briefs-cerd-unga-resolution-racialized-chattel-enslavement"
+    },
+    "657fdeede6035b54": {
+      "first_seen": "2026-12-19",
+      "url": "https://au.int/en/pressreleases/20261218/auc-chairperson-received-uaes-candidate-position-un-secretary-general"
     },
     "659f1da1a46a4de3": {
       "first_seen": "2026-11-15",
@@ -1881,6 +1905,10 @@
       "first_seen": "2026-11-15",
       "url": "https://smartafrica.org/anca-africas-gateway-to-cybersecurity/"
     },
+    "c2dce32e168cf40d": {
+      "first_seen": "2026-12-19",
+      "url": "https://www.ecowas.int/ecowas-and-the-world-bank-review-project-results-and-harness-lessons-to-advance-regional-electricity-access/"
+    },
     "c31541476e79d406": {
       "first_seen": "2026-11-23",
       "url": "https://au.int/en/newsevents/20261123/training-workshop-early-warning-systems-artificial-intelligence-ai-and"
@@ -2328,6 +2356,10 @@
     "f53a06a31d53e888": {
       "first_seen": "2026-11-15",
       "url": "https://ecosocc.au.int/en/documents/2026-02-11/2026-ecosocc-annual-procurement-plan"
+    },
+    "f56ab8132c797799": {
+      "first_seen": "2026-12-19",
+      "url": "https://au.int/en/pressreleases/20261214/au-and-global-africa-brief-global-town-hall-strengthen-diaspora-partnership"
     },
     "f56f8d6eda66c955": {
       "first_seen": "2026-11-17",
