@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-19T12:43:49+00:00",
+      "checked": "2026-12-20T12:49:55+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-19T12:43:59+00:00",
+      "checked": "2026-12-20T12:50:03+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-19T12:43:45+00:00",
+      "checked": "2026-12-20T12:49:51+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-19T12:44:04+00:00",
+      "checked": "2026-12-20T12:50:07+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-19T12:43:34+00:00",
+      "checked": "2026-12-20T12:49:40+00:00",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 12:33:38 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:49:40 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-19T12:43:38+00:00",
+      "checked": "2026-12-20T12:49:45+00:00",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 12:32:38 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:38:36 GMT"
     },
     "au-press": {
-      "checked": "2026-12-19T12:43:31+00:00",
+      "checked": "2026-12-20T12:49:38+00:00",
       "etag": null,
-      "last_modified": "Sat, 19 Dec 2026 12:30:23 GMT"
+      "last_modified": "Sun, 20 Dec 2026 12:46:04 GMT"
     },
     "cphia": {
-      "checked": "2026-12-19T12:44:08+00:00",
+      "checked": "2026-12-20T12:50:10+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-19T12:43:41+00:00",
-      "etag": "\"1797684221-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 12:43:41 GMT"
+      "checked": "2026-12-20T12:49:48+00:00",
+      "etag": "\"1797770988-gzip\"",
+      "last_modified": "Sun, 20 Dec 2026 12:49:48 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-19T12:44:12+00:00",
+      "checked": "2026-12-20T12:50:17+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-19T12:44:39+00:00",
-      "etag": "W/\"ea1f0dae7d319f477b9f02af5dca68cd\"",
+      "checked": "2026-12-20T12:50:41+00:00",
+      "etag": "W/\"c5ca8f3b1604d14c9e08145baae63ce9\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-19T12:44:34+00:00",
+      "checked": "2026-12-20T12:50:36+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-19T12:44:18+00:00",
+      "checked": "2026-12-20T12:50:22+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-19T12:44:23+00:00",
-      "etag": "\"1797679403-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 11:23:23 GMT"
+      "checked": "2026-12-20T12:50:27+00:00",
+      "etag": "\"1797686502-gzip\"",
+      "last_modified": "Sat, 19 Dec 2026 13:21:42 GMT"
     },
     "who-gb": {
       "checked": "2026-12-19T12:44:21+00:00",
