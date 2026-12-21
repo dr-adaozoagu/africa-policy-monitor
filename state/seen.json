@@ -1,74 +1,74 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-20T12:49:55+00:00",
+      "checked": "2026-12-21T16:08:16+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-20T12:50:03+00:00",
+      "checked": "2026-12-21T16:08:26+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-20T12:49:51+00:00",
+      "checked": "2026-12-21T16:08:11+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-20T12:50:07+00:00",
+      "checked": "2026-12-21T16:08:30+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-20T12:49:40+00:00",
+      "checked": "2026-12-21T16:07:56+00:00",
       "etag": null,
-      "last_modified": "Sun, 20 Dec 2026 12:49:40 GMT"
+      "last_modified": "Mon, 21 Dec 2026 16:07:55 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-20T12:49:45+00:00",
+      "checked": "2026-12-21T16:08:01+00:00",
       "etag": null,
-      "last_modified": "Sun, 20 Dec 2026 12:38:36 GMT"
+      "last_modified": "Mon, 21 Dec 2026 16:03:07 GMT"
     },
     "au-press": {
-      "checked": "2026-12-20T12:49:38+00:00",
+      "checked": "2026-12-21T16:07:53+00:00",
       "etag": null,
-      "last_modified": "Sun, 20 Dec 2026 12:46:04 GMT"
+      "last_modified": "Mon, 21 Dec 2026 16:02:12 GMT"
     },
     "cphia": {
-      "checked": "2026-12-20T12:50:10+00:00",
+      "checked": "2026-12-21T16:08:34+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-20T12:49:48+00:00",
-      "etag": "\"1797770988-gzip\"",
-      "last_modified": "Sun, 20 Dec 2026 12:49:48 GMT"
+      "checked": "2026-12-21T16:08:03+00:00",
+      "etag": "\"1797869283-gzip\"",
+      "last_modified": "Mon, 21 Dec 2026 16:08:03 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-20T12:50:17+00:00",
+      "checked": "2026-12-21T16:08:37+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-20T12:50:41+00:00",
-      "etag": "W/\"c5ca8f3b1604d14c9e08145baae63ce9\"",
+      "checked": "2026-12-21T16:09:02+00:00",
+      "etag": "W/\"100d0888cad74e906e6a52763d01a43e\"",
       "last_modified": null
     },
     "smart-africa": {
-      "checked": "2026-12-20T12:50:36+00:00",
+      "checked": "2026-12-21T16:08:57+00:00",
       "etag": null,
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-20T12:50:22+00:00",
+      "checked": "2026-12-21T16:08:43+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-20T12:50:27+00:00",
-      "etag": "\"1797686502-gzip\"",
-      "last_modified": "Sat, 19 Dec 2026 13:21:42 GMT"
+      "checked": "2026-12-21T16:08:48+00:00",
+      "etag": "\"1797867359-gzip\"",
+      "last_modified": "Mon, 21 Dec 2026 15:35:59 GMT"
     },
     "who-gb": {
       "checked": "2026-12-19T12:44:21+00:00",
@@ -409,6 +409,10 @@
       "first_seen": "2026-11-16",
       "url": "https://au.int/en/pressreleases/20261116/auc-chairperson-welcomes-re-election-mr-gilbert-f-houngbo-dg-ilo"
     },
+    "1ff0891d917302d0": {
+      "first_seen": "2026-12-21",
+      "url": "https://africacdc.org/news-item/beyond-the-frontlines-how-furaha-is-building-trust-and-protecting-lives-in-the-fight-against-ebola/"
+    },
     "2051220e5ebedf09": {
       "first_seen": "2026-12-04",
       "url": "https://www.ecowas.int/ecowas-administration-and-finance-committee-opens-40th-meeting-reaffirming-commitment-to-stronger-institutions-and-rigorous-financial-governance/"
@@ -536,6 +540,10 @@
     "2b7cca65a6c73412": {
       "first_seen": "2026-12-05",
       "url": "https://au.int/en/pressreleases/20261204/first-strategic-engagement-african-group-ambassadors-accredited-egypt"
+    },
+    "2b8275c9e73468a8": {
+      "first_seen": "2026-12-21",
+      "url": "https://africacdc.org/news-item/africa-cdc-and-who-high-level-joint-mission-supports-the-drc-government-in-strengthening-ebola-response-coordination-and-scaling-up-the-village-centered-response/"
     },
     "2c50c44c6d209ca3": {
       "first_seen": "2026-12-15",
@@ -2156,6 +2164,10 @@
     "dea5d63aa9a23b71": {
       "first_seen": "2026-11-16",
       "url": "https://www.wahooas.org/web-ooas/publication/deciphering-seasonality-lassa-fever-nigeria-2019-2023-and-mathematical-modelling"
+    },
+    "df7a64a68d69c316": {
+      "first_seen": "2026-12-21",
+      "url": "https://au.int/en/pressreleases/20261221/auc-deputy-chairperson-delivered-remarks-closing-53rd-prc-session"
     },
     "df7aaac837ed42da": {
       "first_seen": "2026-11-15",
