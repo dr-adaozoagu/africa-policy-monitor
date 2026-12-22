@@ -1,14 +1,9 @@
-# Index discovery scan — 2026-12-21T16:09:04+00:00
+# Index discovery scan — 2026-12-22T14:35:26+00:00
 
 Candidates require primary-page verification. Newly discovered does not mean newly published. Retitled does not mean substantively revised.
 
 ## Candidates
-
-- EAC — EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance (retitled candidate)
-  https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20
-
-- SADC — SADC ADVANCES CONSULTATIONS ON A HARMONISED REGIONAL CARBON... (newly discovered candidate)
-  https://www.sadc.int/latest-news/sadc-advances-consultations-harmonised-regional-carbon-market-framework 
+No new or retitled matching links detected on successfully checked, previously baselined indexes. This does not establish absence of policy developments.
 
 ## Coverage
 12/13 sources fetched; 0 new baselines.

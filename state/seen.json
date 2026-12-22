@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-21T16:08:16+00:00",
+      "checked": "2026-12-22T14:34:40+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-21T16:08:26+00:00",
+      "checked": "2026-12-22T14:34:47+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-21T16:08:11+00:00",
+      "checked": "2026-12-22T14:34:35+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-21T16:08:30+00:00",
+      "checked": "2026-12-22T14:34:51+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-21T16:07:56+00:00",
+      "checked": "2026-12-22T14:34:23+00:00",
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 16:07:55 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:34:23 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-21T16:08:01+00:00",
+      "checked": "2026-12-22T14:34:28+00:00",
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 16:03:07 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:34:28 GMT"
     },
     "au-press": {
-      "checked": "2026-12-21T16:07:53+00:00",
+      "checked": "2026-12-22T14:34:20+00:00",
       "etag": null,
-      "last_modified": "Mon, 21 Dec 2026 16:02:12 GMT"
+      "last_modified": "Tue, 22 Dec 2026 14:34:20 GMT"
     },
     "cphia": {
-      "checked": "2026-12-21T16:08:34+00:00",
+      "checked": "2026-12-22T14:34:55+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-21T16:08:03+00:00",
-      "etag": "\"1797869283-gzip\"",
-      "last_modified": "Mon, 21 Dec 2026 16:08:03 GMT"
+      "checked": "2026-12-22T14:34:31+00:00",
+      "etag": "\"1797950071-gzip\"",
+      "last_modified": "Tue, 22 Dec 2026 14:34:31 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-21T16:08:37+00:00",
+      "checked": "2026-12-22T14:34:59+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -61,14 +61,14 @@
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-21T16:08:43+00:00",
+      "checked": "2026-12-22T14:35:04+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-21T16:08:48+00:00",
-      "etag": "\"1797867359-gzip\"",
-      "last_modified": "Mon, 21 Dec 2026 15:35:59 GMT"
+      "checked": "2026-12-22T14:35:10+00:00",
+      "etag": "\"1797950110-gzip\"",
+      "last_modified": "Tue, 22 Dec 2026 14:35:10 GMT"
     },
     "who-gb": {
       "checked": "2026-12-19T12:44:21+00:00",
@@ -357,6 +357,10 @@
       "first_seen": "2026-11-15",
       "url": "https://www.ecowas.int/"
     },
+    "19c05494e63dd87b": {
+      "first_seen": "2026-12-22",
+      "url": "https://www.ecowas.int/cpaps-calls-for-synergy-among-member-states-to-enhance-the-full-operationalization-of-the-ecowas-logistics-depot-lungi-sierra-leone/"
+    },
     "19d954daa5938eed": {
       "first_seen": "2026-11-25",
       "url": "https://africacdc.org/news-item/statement-of-the-governing-board-of-the-africa-centres-for-disease-control-and-prevention-africa-cdc/"
@@ -552,6 +556,10 @@
     "2d1175d7fb91ad88": {
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/video-library/waho-convenes-technical-session-regional-community-health-policy-cotonou-23-march"
+    },
+    "2d3004dadd64211b": {
+      "first_seen": "2026-12-22",
+      "url": "https://www.ecowas.int/13th-meeting-of-the-regional-coordination-council-of-the-ecowas-volunteers-programme-at-zuma-rock/"
     },
     "2d37beafc249cf8d": {
       "first_seen": "2026-12-03",
@@ -989,6 +997,10 @@
       "first_seen": "2026-11-16",
       "url": "https://www.wahooas.org/web-ooas/publication/strengthening-regional-cooperation-combat-lassa-fever-and-emerging-infectious-diseases"
     },
+    "5a58d9c56da3f089": {
+      "first_seen": "2026-12-22",
+      "url": "https://au.int/en/pressreleases/20261222/chairperson-receives-ombudsman-and-mediation-annual-report"
+    },
     "5a5f2e0b27b4f3f8": {
       "first_seen": "2026-12-04",
       "url": "https://www.ecowas.int/ecowas-and-world-bank-review-regional-integration-portfolio-reaffirm-commitment-to-accelerating-development-impact-in-west-africa/"
@@ -1072,6 +1084,10 @@
     "6247643d06d09641": {
       "first_seen": "2026-11-16",
       "url": "https://africacdc.org/news-item/africa-cdc-and-canada-deepen-partnership-to-strengthen-africas-defences-against-health-threats/"
+    },
+    "624a657ae53047c4": {
+      "first_seen": "2026-12-22",
+      "url": "https://www.ecowas.int/10th-world-conference-on-obstetric-fistula-ecowas-calls-for-concrete-commitments-to-eliminate-it-by-2030/"
     },
     "62a1db5aaed162f0": {
       "first_seen": "2026-11-16",
@@ -1733,6 +1749,10 @@
       "first_seen": "2026-11-28",
       "url": "https://www.ecowas.int/the-permanent-representation-of-ecowas-to-au-and-unhcr-reaffirm-their-strategic-partnership-for-the-protection-and-inclusion-of-refugees/"
     },
+    "ab7b7fe238f24f9d": {
+      "first_seen": "2026-12-22",
+      "url": "https://www.ecowas.int/ecowas-commission-convenes-technical-validation-workshop-for-its-regional-blue-economy-strategy-ecobes/"
+    },
     "ab932de3f0ec12c9": {
       "first_seen": "2026-11-18",
       "url": "https://au.int/en/speeches/20261117/statement-harsen-nyambe-nyambe-director-sustainable-environment-and-blue-economy"
@@ -1933,6 +1953,10 @@
       "first_seen": "2026-11-29",
       "url": "https://www.wahooas.org/web-ooas/publication/waho-annual-report-2022"
     },
+    "c681a287d9a91ea2": {
+      "first_seen": "2026-12-22",
+      "url": "https://www.ecowas.int/the-ecowas-commission-and-the-ecowas-regional-competition-authority-strengthen-their-dialogue-on-the-governance-independence-and-effectiveness-of-the-institution/"
+    },
     "c6b8305d9555452e": {
       "first_seen": "2026-11-15",
       "url": "https://www.threads.com/@africanunion_official"
@@ -2028,6 +2052,10 @@
     "cf4de3bf84d1dbf3": {
       "first_seen": "2026-11-15",
       "url": "https://x.com/_AfricanUnion"
+    },
+    "d0f763c0c5d84dfc": {
+      "first_seen": "2026-12-22",
+      "url": "https://www.ecowas.int/ecowas-commission-strengthens-institutional-capacity-through-a-validation-workshop-on-eu-cooperation-instruments-and-project-management/"
     },
     "d1d25c020abadc86": {
       "first_seen": "2026-11-15",
@@ -2229,6 +2257,10 @@
       "first_seen": "2026-12-03",
       "url": "https://au.int/en/document/aids-watch-africa-strategic-framework-2016-2030"
     },
+    "e657bcb6b4dab88f": {
+      "first_seen": "2026-12-22",
+      "url": "https://au.int/en/pressreleases/20261222/meeting-he-amb-jiang-feng-head-mission-china-african-union"
+    },
     "e6fd4b72be79a049": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/bundibugyo-virus-disease-outbreak-situational-report-june-22026"
@@ -2324,6 +2356,10 @@
     "f1a0189456aff298": {
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/publication"
+    },
+    "f214662711bda569": {
+      "first_seen": "2026-12-22",
+      "url": "https://au.int/en/pressreleases/20261221/african-union-member-states-urged-turn-migration-pledges-reality"
     },
     "f2353ca4a24278f5": {
       "first_seen": "2026-11-18",
