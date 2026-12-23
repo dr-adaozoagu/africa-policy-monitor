@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-22T14:34:40+00:00",
+      "checked": "2026-12-23T14:17:27+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-22T14:34:47+00:00",
+      "checked": "2026-12-23T14:17:34+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-22T14:34:35+00:00",
+      "checked": "2026-12-23T14:17:22+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-22T14:34:51+00:00",
+      "checked": "2026-12-23T14:17:38+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-22T14:34:23+00:00",
+      "checked": "2026-12-23T14:17:06+00:00",
       "etag": null,
-      "last_modified": "Tue, 22 Dec 2026 14:34:23 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:17:06 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-22T14:34:28+00:00",
+      "checked": "2026-12-23T14:17:12+00:00",
       "etag": null,
-      "last_modified": "Tue, 22 Dec 2026 14:34:28 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:17:11 GMT"
     },
     "au-press": {
-      "checked": "2026-12-22T14:34:20+00:00",
+      "checked": "2026-12-23T14:17:03+00:00",
       "etag": null,
-      "last_modified": "Tue, 22 Dec 2026 14:34:20 GMT"
+      "last_modified": "Wed, 23 Dec 2026 14:15:33 GMT"
     },
     "cphia": {
-      "checked": "2026-12-22T14:34:55+00:00",
+      "checked": "2026-12-23T14:17:42+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-22T14:34:31+00:00",
-      "etag": "\"1797950071-gzip\"",
-      "last_modified": "Tue, 22 Dec 2026 14:34:31 GMT"
+      "checked": "2026-12-23T14:17:14+00:00",
+      "etag": "\"1798035434-gzip\"",
+      "last_modified": "Wed, 23 Dec 2026 14:17:14 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-22T14:34:59+00:00",
+      "checked": "2026-12-23T14:17:46+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -61,19 +61,19 @@
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-22T14:35:04+00:00",
+      "checked": "2026-12-23T14:17:51+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-22T14:35:10+00:00",
-      "etag": "\"1797950110-gzip\"",
-      "last_modified": "Tue, 22 Dec 2026 14:35:10 GMT"
+      "checked": "2026-12-23T14:17:57+00:00",
+      "etag": "\"1798035476-gzip\"",
+      "last_modified": "Wed, 23 Dec 2026 14:17:56 GMT"
     },
     "who-gb": {
-      "checked": "2026-12-19T12:44:21+00:00",
-      "etag": "\"804272cf18edd1:0\"",
-      "last_modified": "Fri, 18 Dec 2026 13:10:37 GMT"
+      "checked": "2026-12-23T14:17:54+00:00",
+      "etag": "\"802be5cfc892dd1:0\"",
+      "last_modified": "Wed, 23 Dec 2026 10:31:47 GMT"
     }
   },
   "seen": {
@@ -124,6 +124,10 @@
     "042c2f8b5dcb723c": {
       "first_seen": "2026-11-23",
       "url": "https://au.int/en/speeches/20261119/statement-he-silvia-paula-valentim-lutucuta-angolas-minister-health"
+    },
+    "04fe27db6447603e": {
+      "first_seen": "2026-12-23",
+      "url": "https://au.int/en/pressreleases/20261216/african-nations-agree-plan-operationalise-continental-labour-council"
     },
     "055851edfd7fd243": {
       "first_seen": "2026-11-16",
@@ -1373,6 +1377,10 @@
       "first_seen": "2026-12-04",
       "url": "https://www.ecowas.int/vice-president-of-the-ecowas-commission-receives-french-special-envoy-for-the-sahel/"
     },
+    "7f359548e04e80d4": {
+      "first_seen": "2026-12-23",
+      "url": "https://au.int/en/pressreleases/20261216/kigali-communique-tripartite-conference-effective-labour-migration"
+    },
     "7f982edebbe9d4a7": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/leveraging-youth-engagement-for-emergency-response-learnings-from-the-au-bingwa-initiative"
@@ -2300,6 +2308,10 @@
     "e96bd5054527431a": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/pressreleases/20261109/african-union-and-uganda-officially-signs-host-agreement-african"
+    },
+    "e98e99912ca24694": {
+      "first_seen": "2026-12-23",
+      "url": "https://au.int/en/pressreleases/20261222/40th-au-summit-online-registration-journalists-now-open"
     },
     "e9bcbda56dc48983": {
       "first_seen": "2026-12-11",
