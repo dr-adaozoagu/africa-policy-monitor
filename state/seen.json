@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-23T14:17:27+00:00",
+      "checked": "2026-12-24T14:19:22+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-23T14:17:34+00:00",
+      "checked": "2026-12-24T14:19:30+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-23T14:17:22+00:00",
+      "checked": "2026-12-24T14:19:19+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-23T14:17:38+00:00",
+      "checked": "2026-12-24T14:19:34+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-23T14:17:06+00:00",
+      "checked": "2026-12-24T14:19:08+00:00",
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 14:17:06 GMT"
+      "last_modified": "Thu, 24 Dec 2026 14:08:15 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-23T14:17:12+00:00",
+      "checked": "2026-12-24T14:19:12+00:00",
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 14:17:11 GMT"
+      "last_modified": "Thu, 24 Dec 2026 14:07:06 GMT"
     },
     "au-press": {
-      "checked": "2026-12-23T14:17:03+00:00",
+      "checked": "2026-12-24T14:19:06+00:00",
       "etag": null,
-      "last_modified": "Wed, 23 Dec 2026 14:15:33 GMT"
+      "last_modified": "Thu, 24 Dec 2026 14:17:20 GMT"
     },
     "cphia": {
-      "checked": "2026-12-23T14:17:42+00:00",
+      "checked": "2026-12-24T14:19:39+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-23T14:17:14+00:00",
-      "etag": "\"1798035434-gzip\"",
-      "last_modified": "Wed, 23 Dec 2026 14:17:14 GMT"
+      "checked": "2026-12-24T14:19:15+00:00",
+      "etag": "\"1798121955-gzip\"",
+      "last_modified": "Thu, 24 Dec 2026 14:19:15 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-23T14:17:46+00:00",
+      "checked": "2026-12-24T14:19:42+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -61,14 +61,14 @@
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-23T14:17:51+00:00",
+      "checked": "2026-12-24T14:19:48+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-23T14:17:57+00:00",
-      "etag": "\"1798035476-gzip\"",
-      "last_modified": "Wed, 23 Dec 2026 14:17:56 GMT"
+      "checked": "2026-12-24T14:19:54+00:00",
+      "etag": "\"1798113945-gzip\"",
+      "last_modified": "Thu, 24 Dec 2026 12:05:45 GMT"
     },
     "who-gb": {
       "checked": "2026-12-23T14:17:54+00:00",
@@ -220,6 +220,10 @@
     "0c0a605066e6a884": {
       "first_seen": "2026-11-24",
       "url": "https://www.wahooas.org/web-ooas/index.php/news/ecowas-commission-president-visits-wahos-premises-grand-bassam-and-reaffirms-his-support-staff"
+    },
+    "0cc6fdaa545a341e": {
+      "first_seen": "2026-12-24",
+      "url": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/"
     },
     "0cc9a0d25c8528ba": {
       "first_seen": "2026-12-06",
@@ -1173,6 +1177,10 @@
       "first_seen": "2026-11-15",
       "url": "https://www.wahooas.org/web-ooas/"
     },
+    "6af33215e6b03bd7": {
+      "first_seen": "2026-12-24",
+      "url": "https://au.int/en/pressreleases/20261224/auc-chairperson-welcomes-appointment-ms-catherine-pollard-interim-unsg"
+    },
     "6b8e1a9cba5f31d1": {
       "first_seen": "2026-11-17",
       "url": "https://www.ecowas.int/ecowas-world-bank-intensify-efforts-to-bridge-regional-electricity-access-gap/"
@@ -1424,6 +1432,10 @@
     "83edde5b765d59f4": {
       "first_seen": "2026-11-28",
       "url": "https://www.ecowas.int/the-vice-president-of-the-ecowas-commission-receives-the-spanish-ambassador-to-nigeria/"
+    },
+    "83f2c67e6fd40d35": {
+      "first_seen": "2026-12-24",
+      "url": "https://au.int/en/pressreleases/20261224/strengthening-institutional-efficiency-delivering-better-services"
     },
     "847c2f01b23c8037": {
       "first_seen": "2026-12-17",
@@ -2320,6 +2332,10 @@
     "eab1a8e2c853a62a": {
       "first_seen": "2026-11-15",
       "url": "https://www.afro.who.int/sites/default/files/Request%20to%20submit%20a%20statement%20by%20accredited%20non-State%20actors%20at%20sessions%20of%20the%20WHO%20Regional%20Committee%20for%20Africa.pdf"
+    },
+    "eb0ec0806f882cc4": {
+      "first_seen": "2026-12-24",
+      "url": "https://www.ecowas.int/ecowas-group-at-the-united-nations-honours-h-e-amina-j-mohammed-as-she-concludes-her-tenure-as-the-deputy-secretary-general-of-the-united-nations/"
     },
     "eb479f0a611ea05d": {
       "first_seen": "2026-11-15",
