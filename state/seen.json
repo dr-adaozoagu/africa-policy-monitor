@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-24T14:19:22+00:00",
+      "checked": "2026-12-25T14:15:58+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-24T14:19:30+00:00",
+      "checked": "2026-12-25T14:16:06+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-24T14:19:19+00:00",
+      "checked": "2026-12-25T14:15:55+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-24T14:19:34+00:00",
+      "checked": "2026-12-25T14:16:10+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-24T14:19:08+00:00",
+      "checked": "2026-12-25T14:15:44+00:00",
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 14:08:15 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:08:20 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-24T14:19:12+00:00",
+      "checked": "2026-12-25T14:15:49+00:00",
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 14:07:06 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:15:48 GMT"
     },
     "au-press": {
-      "checked": "2026-12-24T14:19:06+00:00",
+      "checked": "2026-12-25T14:15:42+00:00",
       "etag": null,
-      "last_modified": "Thu, 24 Dec 2026 14:17:20 GMT"
+      "last_modified": "Fri, 25 Dec 2026 14:00:17 GMT"
     },
     "cphia": {
-      "checked": "2026-12-24T14:19:39+00:00",
+      "checked": "2026-12-25T14:16:14+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-24T14:19:15+00:00",
-      "etag": "\"1798121955-gzip\"",
-      "last_modified": "Thu, 24 Dec 2026 14:19:15 GMT"
+      "checked": "2026-12-25T14:15:51+00:00",
+      "etag": "\"1798208151-gzip\"",
+      "last_modified": "Fri, 25 Dec 2026 14:15:51 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-24T14:19:42+00:00",
+      "checked": "2026-12-25T14:16:18+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -61,14 +61,14 @@
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-24T14:19:48+00:00",
+      "checked": "2026-12-25T14:16:23+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-24T14:19:54+00:00",
-      "etag": "\"1798113945-gzip\"",
-      "last_modified": "Thu, 24 Dec 2026 12:05:45 GMT"
+      "checked": "2026-12-25T14:16:28+00:00",
+      "etag": "\"1798151902-gzip\"",
+      "last_modified": "Thu, 24 Dec 2026 22:38:22 GMT"
     },
     "who-gb": {
       "checked": "2026-12-23T14:17:54+00:00",
@@ -1193,6 +1193,10 @@
       "first_seen": "2026-11-17",
       "url": "https://au.int/en/pressreleases/20261117/auc-chairperson-received-permanent-representative-republic-south-sudan"
     },
+    "6bbd46e63d10c73f": {
+      "first_seen": "2026-12-25",
+      "url": "https://au.int/en/pressreleases/20261224/statement-auc-chairperson-relations-between-ethiopia-and-sudan"
+    },
     "6c7638b7a1e88a07": {
       "first_seen": "2026-11-15",
       "url": "https://au.int/en/documents/20261016/continental-report-fourth-bi-ennial-report-programme-action-implementation"
@@ -1440,6 +1444,10 @@
     "847c2f01b23c8037": {
       "first_seen": "2026-12-17",
       "url": "https://au.int/en/pressreleases/20261217/doral-declaration-african-union-g20-leaders-summit"
+    },
+    "85dc2b208e74fbc9": {
+      "first_seen": "2026-12-25",
+      "url": "https://au.int/en/pressreleases/20261223/au-advances-continental-digital-platform-unlock-africas-mineral-wealth"
     },
     "862fde172b68fa26": {
       "first_seen": "2026-11-16",
