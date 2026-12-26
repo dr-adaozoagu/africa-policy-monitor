@@ -1,58 +1,58 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-25T14:15:58+00:00",
+      "checked": "2026-12-26T13:40:52+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-25T14:16:06+00:00",
+      "checked": "2026-12-26T13:41:00+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-25T14:15:55+00:00",
+      "checked": "2026-12-26T13:40:48+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-25T14:16:10+00:00",
+      "checked": "2026-12-26T13:41:05+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-25T14:15:44+00:00",
+      "checked": "2026-12-26T13:40:36+00:00",
       "etag": null,
-      "last_modified": "Fri, 25 Dec 2026 14:08:20 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:36:36 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-25T14:15:49+00:00",
+      "checked": "2026-12-26T13:40:41+00:00",
       "etag": null,
-      "last_modified": "Fri, 25 Dec 2026 14:15:48 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:40:41 GMT"
     },
     "au-press": {
-      "checked": "2026-12-25T14:15:42+00:00",
+      "checked": "2026-12-26T13:40:34+00:00",
       "etag": null,
-      "last_modified": "Fri, 25 Dec 2026 14:00:17 GMT"
+      "last_modified": "Sat, 26 Dec 2026 13:30:43 GMT"
     },
     "cphia": {
-      "checked": "2026-12-25T14:16:14+00:00",
+      "checked": "2026-12-26T13:41:09+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-25T14:15:51+00:00",
-      "etag": "\"1798208151-gzip\"",
-      "last_modified": "Fri, 25 Dec 2026 14:15:51 GMT"
+      "checked": "2026-12-26T13:40:44+00:00",
+      "etag": "\"1798292444-gzip\"",
+      "last_modified": "Sat, 26 Dec 2026 13:40:44 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-25T14:16:18+00:00",
+      "checked": "2026-12-26T13:41:13+00:00",
       "etag": null,
       "last_modified": null
     },
     "ndhi": {
-      "checked": "2026-12-21T16:09:02+00:00",
-      "etag": "W/\"100d0888cad74e906e6a52763d01a43e\"",
+      "checked": "2026-12-26T13:41:40+00:00",
+      "etag": "W/\"7734dc55389a6e99aba3bb0a46ff051f\"",
       "last_modified": null
     },
     "smart-africa": {
@@ -61,12 +61,12 @@
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-25T14:16:23+00:00",
+      "checked": "2026-12-26T13:41:19+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-25T14:16:28+00:00",
+      "checked": "2026-12-26T13:41:24+00:00",
       "etag": "\"1798151902-gzip\"",
       "last_modified": "Thu, 24 Dec 2026 22:38:22 GMT"
     },
@@ -1725,6 +1725,10 @@
       "first_seen": "2026-12-03",
       "url": "https://au.int/en/summit/coordination/4"
     },
+    "a399b733975b00e2": {
+      "first_seen": "2026-12-26",
+      "url": "https://au.int/en/pressreleases/20261226/auc-chairperson-strongly-condemns-terrorist-attack-chad-reaffirms-solidarity"
+    },
     "a4d188c9c94e5d72": {
       "first_seen": "2026-11-15",
       "url": "https://cphia.africacdc.org/programme?session=279"
@@ -2132,6 +2136,10 @@
     "d71f25bb00c852b0": {
       "first_seen": "2026-11-15",
       "url": "https://africacdc.org/news-item/declaration-dafrica-cdc-sur-lattaque-au-nord-kivu-en-rdc/"
+    },
+    "d784e4e9001e612d": {
+      "first_seen": "2026-12-26",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "d7a2313175592315": {
       "first_seen": "2026-12-07",
