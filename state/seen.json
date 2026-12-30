@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-29T15:25:06+00:00",
+      "checked": "2026-12-30T14:41:20+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-29T15:25:14+00:00",
+      "checked": "2026-12-30T14:41:27+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-29T15:25:03+00:00",
+      "checked": "2026-12-30T14:41:15+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-29T15:25:19+00:00",
+      "checked": "2026-12-30T14:41:32+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-29T15:24:52+00:00",
+      "checked": "2026-12-30T14:41:04+00:00",
       "etag": null,
-      "last_modified": "Tue, 29 Dec 2026 15:10:51 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:37:12 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-29T15:24:56+00:00",
+      "checked": "2026-12-30T14:41:08+00:00",
       "etag": null,
-      "last_modified": "Tue, 29 Dec 2026 15:15:29 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:30:10 GMT"
     },
     "au-press": {
-      "checked": "2026-12-29T15:24:49+00:00",
+      "checked": "2026-12-30T14:41:01+00:00",
       "etag": null,
-      "last_modified": "Tue, 29 Dec 2026 15:16:06 GMT"
+      "last_modified": "Wed, 30 Dec 2026 14:30:32 GMT"
     },
     "cphia": {
-      "checked": "2026-12-29T15:25:23+00:00",
+      "checked": "2026-12-30T14:41:35+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-29T15:24:59+00:00",
-      "etag": "\"1798557899-gzip\"",
-      "last_modified": "Tue, 29 Dec 2026 15:24:59 GMT"
+      "checked": "2026-12-30T14:41:11+00:00",
+      "etag": "\"1798641671-gzip\"",
+      "last_modified": "Wed, 30 Dec 2026 14:41:11 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-29T15:25:26+00:00",
+      "checked": "2026-12-30T14:41:39+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -61,12 +61,12 @@
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-29T15:25:32+00:00",
+      "checked": "2026-12-30T14:41:44+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-29T15:25:37+00:00",
+      "checked": "2026-12-30T14:41:50+00:00",
       "etag": "\"1798541569-gzip\"",
       "last_modified": "Tue, 29 Dec 2026 10:52:49 GMT"
     },
@@ -404,6 +404,10 @@
     "1d114b579ffd57e8": {
       "first_seen": "2026-11-18",
       "url": "https://khub.africacdc.org/browse/authors"
+    },
+    "1d2d8d4c87024446": {
+      "first_seen": "2026-12-30",
+      "url": "https://www.wahooas.org/web-ooas/news/commitment-action-waho-calls-investment-preparedness-next-epidemic"
     },
     "1dbd3821d98518f4": {
       "first_seen": "2026-12-03",
@@ -2032,6 +2036,10 @@
     "c87ddb82ba235c31": {
       "first_seen": "2026-11-15",
       "url": "https://cphia.africacdc.org/abstracts"
+    },
+    "c8b76e11a502e371": {
+      "first_seen": "2026-12-30",
+      "url": "https://khub.africacdc.org/browse/authors"
     },
     "c8d3cca8c757b9f9": {
       "first_seen": "2026-11-15",
