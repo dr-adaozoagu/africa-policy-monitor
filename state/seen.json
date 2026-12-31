@@ -1,52 +1,52 @@
 {
   "http": {
     "africacdc-items": {
-      "checked": "2026-12-30T14:41:20+00:00",
+      "checked": "2026-12-31T14:53:02+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-khub": {
-      "checked": "2026-12-30T14:41:27+00:00",
+      "checked": "2026-12-31T14:53:10+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-news": {
-      "checked": "2026-12-30T14:41:15+00:00",
+      "checked": "2026-12-31T14:52:58+00:00",
       "etag": null,
       "last_modified": null
     },
     "africacdc-youth": {
-      "checked": "2026-12-30T14:41:32+00:00",
+      "checked": "2026-12-31T14:53:14+00:00",
       "etag": null,
       "last_modified": null
     },
     "au-decisions": {
-      "checked": "2026-12-30T14:41:04+00:00",
+      "checked": "2026-12-31T14:52:48+00:00",
       "etag": null,
-      "last_modified": "Wed, 30 Dec 2026 14:37:12 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:37:26 GMT"
     },
     "au-documents": {
-      "checked": "2026-12-30T14:41:08+00:00",
+      "checked": "2026-12-31T14:52:52+00:00",
       "etag": null,
-      "last_modified": "Wed, 30 Dec 2026 14:30:10 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:45:59 GMT"
     },
     "au-press": {
-      "checked": "2026-12-30T14:41:01+00:00",
+      "checked": "2026-12-31T14:52:45+00:00",
       "etag": null,
-      "last_modified": "Wed, 30 Dec 2026 14:30:32 GMT"
+      "last_modified": "Thu, 31 Dec 2026 14:46:26 GMT"
     },
     "cphia": {
-      "checked": "2026-12-30T14:41:35+00:00",
+      "checked": "2026-12-31T14:53:17+00:00",
       "etag": null,
       "last_modified": null
     },
     "ecosocc": {
-      "checked": "2026-12-30T14:41:11+00:00",
-      "etag": "\"1798641671-gzip\"",
-      "last_modified": "Wed, 30 Dec 2026 14:41:11 GMT"
+      "checked": "2026-12-31T14:52:55+00:00",
+      "etag": "\"1798728774-gzip\"",
+      "last_modified": "Thu, 31 Dec 2026 14:52:54 GMT"
     },
     "ecowas-news": {
-      "checked": "2026-12-30T14:41:39+00:00",
+      "checked": "2026-12-31T14:53:21+00:00",
       "etag": null,
       "last_modified": null
     },
@@ -61,14 +61,14 @@
       "last_modified": null
     },
     "waho-pubs": {
-      "checked": "2026-12-30T14:41:44+00:00",
+      "checked": "2026-12-31T14:53:26+00:00",
       "etag": null,
       "last_modified": null
     },
     "who-afro-rc": {
-      "checked": "2026-12-30T14:41:50+00:00",
-      "etag": "\"1798541569-gzip\"",
-      "last_modified": "Tue, 29 Dec 2026 10:52:49 GMT"
+      "checked": "2026-12-31T14:53:32+00:00",
+      "etag": "\"1798728811-gzip\"",
+      "last_modified": "Thu, 31 Dec 2026 14:53:31 GMT"
     },
     "who-gb": {
       "checked": "2026-12-23T14:17:54+00:00",
@@ -264,6 +264,10 @@
     "0ea56f4e00bc95dd": {
       "first_seen": "2026-11-20",
       "url": "https://www.wahooas.org/web-ooas/news/waho-supports-training-institutions-implementing-ecowas-curricula-herbal-and-traditional"
+    },
+    "0f11452b1d2f0231": {
+      "first_seen": "2026-12-31",
+      "url": "https://www.ecowas.int/ecowas-vice-president-undertakes-high-level-engagements-in-nigeria-to-strengthen-regional-integration-and-institutional-cooperation/"
     },
     "0f1193ddb4867eb7": {
       "first_seen": "2026-11-15",
@@ -1253,6 +1257,10 @@
       "first_seen": "2026-12-16",
       "url": "https://au.int/en/speeches/20261210/talking-points-high-level-event-launch-africa-common-position-and-priorities-2026"
     },
+    "70e15fae3ccee372": {
+      "first_seen": "2026-12-31",
+      "url": "https://www.ecowas.int/ecowas-strengthens-cabo-verdes-capacity-in-arms-transfer-control-through-training-on-the-exemption-procedure-to-the-ecowas-convention-on-small-arms/"
+    },
     "7123f0b557a637e6": {
       "first_seen": "2026-11-15",
       "url": "https://khub.africacdc.org/records/resource/challenges-and-ongoing-actions-to-address-the-mpox-emergency-in-africa"
@@ -1833,6 +1841,10 @@
       "first_seen": "2026-12-05",
       "url": "https://au.int/en/speeches/20261201/opening-remarks-ambassador-azerbaijan-africa-regional-training-and-consultation"
     },
+    "af81744286d07888": {
+      "first_seen": "2026-12-31",
+      "url": "https://www.ecowas.int/may-2027-bring-peace-solidarity-and-hope-to-our-peoples-as-we-continue-to-build-a-stronger-more-united-ecowas-that-is-ever-closer-to-its-citizens/"
+    },
     "afb41a57d8500bc1": {
       "first_seen": "2026-11-21",
       "url": "https://africacdc.org/news-item/from-leadership-to-action-advancing-nigerias-local-vaccine-research-and-manufacturing-capacity/"
@@ -1932,6 +1944,10 @@
     "bc8222b1c7df4ad0": {
       "first_seen": "2026-12-18",
       "url": "https://au.int/en/newsevents/20261218/sixth-ordinary-session-au-stc-public-service-local-government"
+    },
+    "bcc94636b3e37a28": {
+      "first_seen": "2026-12-31",
+      "url": "https://www.ecowas.int/ecowas-deploys-a-long-term-election-observation-mission-ahead-of-the-2027-presidential-election-in-nigeria/"
     },
     "bcf08bbfd06676ee": {
       "first_seen": "2026-11-15",
